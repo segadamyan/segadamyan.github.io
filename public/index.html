@@ -3,109 +3,729 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101312">
-  <meta name="description" content="Sergey Adamyan — Senior Software Engineer in Agentic AI. Project leadership at Cisco and DeepOrigin, software engineering, and selected public projects.">
-  <meta property="og:title" content="Sergey Adamyan — Engineer. Builder. Project lead.">
-  <meta property="og:description" content="Building useful AI systems. Leading projects from idea to delivery.">
+  <meta name="description" content="Sergey Adamyan, Senior Software Engineer in Agentic AI. Browse public project case studies, engineering experience, and work in retrieval, evaluation, and model serving.">
+  <meta name="theme-color" content="#f6f7f0">
   <meta property="og:type" content="website">
-  <title>Sergey Adamyan — Software & Agentic AI</title>
-  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
-  <script src="app.js" defer></script>
+  <meta property="og:title" content="Sergey Adamyan · Agentic AI Engineer">
+  <meta property="og:description" content="Agent systems, retrieval, model serving, and engineering case studies.">
+  <meta property="og:url" content="https://segadamyan.github.io/">
+  <meta property="og:image" content="https://segadamyan.github.io/assets/agent-systems-cover.jpg">
+  <meta property="og:image:alt" content="A green ribbon traveling through a sculpture of layered acrylic and graphite fins">
+  <title>Sergey Adamyan · Agentic AI Engineer</title>
+  <link rel="canonical" href="https://segadamyan.github.io/">
+  <link rel="icon" type="image/svg+xml" href="./assets/mark.svg">
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./app.js"></script>
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header class="site-header wrap">
-    <a class="identity" href="#home" aria-label="Sergey Adamyan home"><span class="monogram">sa<span>.</span></span><span>Sergey Adamyan</span></a>
-    <nav aria-label="Main navigation"><a href="#work">Work</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#about">About</a></nav>
-    <a class="header-contact" href="mailto:adamyanssergey@gmail.com">Let’s talk <span aria-hidden="true">↗</span></a>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="#top">
+        <span class="monogram" aria-hidden="true">SA</span>
+        <span>Sergey Adamyan</span>
+      </a>
+      <nav class="site-nav" aria-label="Portfolio sections">
+        <a href="#work">Case studies</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+      </nav>
+      <a class="header-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+    </div>
   </header>
-  <main id="main">
-    <section class="hero wrap" id="home">
+
+  <main>
+    <section class="wrap hero" aria-labelledby="content">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot"></span> SENIOR SOFTWARE ENGINEER · AGENTIC AI</p>
-        <h1>Engineering<br>what’s <span class="hero-highlight">next.</span></h1>
-        <p class="hero-description">I’m Sergey. I build useful AI systems and lead projects from idea to delivery — currently at Cisco, previously at DeepOrigin.</p>
-        <div class="hero-actions"><a class="button primary" href="#work">Explore my work <span aria-hidden="true">↗</span></a><a class="text-link" href="https://github.com/segadamyan" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></div>
-        <div class="hero-meta"><span class="location-mark" aria-hidden="true">◎</span> Yerevan, Armenia <span class="meta-divider">/</span> Building with purpose</div>
+        <p class="eyebrow hero-label"><span class="live-dot" aria-hidden="true"></span> Senior Agentic AI Engineer</p>
+        <h1 id="content" tabindex="-1">Sergey<br> Adamyan<span>.</span></h1>
+        <p class="hero-summary">I lead agentic AI projects at Cisco. I build systems that retrieve evidence, use tools, and carry complex engineering workflows through to completion.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#work">Explore my work <span aria-hidden="true">↘</span></a>
+          <a class="text-link" href="#experience">Career timeline <span aria-hidden="true">↓</span></a>
+        </div>
       </div>
-      <div class="hero-visual" aria-label="Software engineering, agentic AI, and project leadership">
-        <div class="visual-top"><span class="tiny-label">IDEAS → SYSTEMS → IMPACT</span><span class="visual-plus" aria-hidden="true">+</span></div>
-        <svg class="orbit-art" viewBox="0 0 480 340" role="img" aria-labelledby="orbit-title orbit-desc">
-          <title id="orbit-title">Connected thinking</title><desc id="orbit-desc">An abstract orbital sculpture representing software engineering, AI, and project leadership.</desc>
-          <defs>
-            <linearGradient id="ring-gradient" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c2ffb6"/><stop offset=".5" stop-color="#70d9b4"/><stop offset="1" stop-color="#437765"/></linearGradient>
-            <radialGradient id="core-gradient" cx=".3" cy=".25"><stop stop-color="#e6ffda"/><stop offset=".5" stop-color="#a9ef9c"/><stop offset="1" stop-color="#559c72"/></radialGradient>
-            <radialGradient id="halo"><stop stop-color="#9cedad" stop-opacity=".16"/><stop offset="1" stop-color="#9cedad" stop-opacity="0"/></radialGradient>
-          </defs>
-          <circle cx="240" cy="171" r="170" fill="url(#halo)"/>
-          <g fill="none" stroke="#34403a" stroke-width=".6"><path d="M30 171H450M240 20V322" stroke-dasharray="3 7"/><circle cx="240" cy="171" r="144" stroke-dasharray="2 8"/></g>
-          <g class="sculpture" fill="none" stroke="url(#ring-gradient)" stroke-width="1.8">
-            <ellipse cx="240" cy="171" rx="155" ry="57" transform="rotate(-32 240 171)"/>
-            <ellipse cx="240" cy="171" rx="155" ry="57" transform="rotate(32 240 171)"/>
-            <ellipse cx="240" cy="171" rx="155" ry="57" transform="rotate(90 240 171)"/>
-            <ellipse cx="240" cy="171" rx="136" ry="42" transform="rotate(-32 240 171)" opacity=".28"/>
-            <ellipse cx="240" cy="171" rx="136" ry="42" transform="rotate(32 240 171)" opacity=".28"/>
-          </g>
-          <circle cx="240" cy="171" r="38" fill="url(#core-gradient)"/>
-          <path d="M225 171H255M240 156V186" stroke="#234331" stroke-width="1.4"/>
-          <g fill="#c1ffb3"><circle cx="109" cy="248" r="5"/><circle cx="371" cy="248" r="4"/><circle cx="240" cy="16" r="4"/></g>
-          <g fill="#96a49c" font-size="8" font-family="ui-monospace,monospace" letter-spacing="1.3"><text x="35" y="93">BUILD</text><text x="402" y="93">LEAD</text><text x="215" y="333">EVOLVE</text></g>
-        </svg>
-        <div class="visual-bottom"><div><span class="tiny-label">MY FOCUS</span><p>Intelligence,<br>put to work.</p></div><span class="visual-arrow" aria-hidden="true">↗</span></div>
-        <div class="visual-caption"><span>Software × AI × Leadership</span><span aria-hidden="true">01 — ∞</span></div>
-      </div>
-    </section>
-    <div class="focus-strip wrap"><span class="tiny-label">A FEW THINGS I CARE ABOUT</span><div><span>Agentic AI</span><span class="strip-dot" aria-hidden="true">✳</span><span>Thoughtful engineering</span><span class="strip-dot" aria-hidden="true">✳</span><span>Project leadership</span></div></div>
-
-    <section class="section wrap" id="work">
-      <div class="section-heading"><div><p class="eyebrow">01 / PROFESSIONAL FOCUS</p><h2>Leading ideas<br>into real software.</h2></div><p>Hands-on engineering and project leadership across engineering and scientific AI.</p></div>
-      <div class="leadership-grid">
-        <article class="leadership-card cisco-card"><div class="card-top"><span class="company-wordmark">Cisco</span><span class="role-badge"><span class="status-dot"></span> CURRENT</span></div><div class="card-symbol" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><p class="tiny-label">AGENTIC AI / ENGINEERING</p><h3>AI for<br>engineering teams.</h3><p>Leading the design and delivery of agentic AI projects that support complex engineering workflows.</p><div class="card-footer"><span>Project leadership</span><span>Software engineering</span></div></article>
-        <article class="leadership-card deeporigin-card"><div class="card-top"><span class="company-wordmark">DeepOrigin<span class="wordmark-dot">.</span></span><span class="role-badge">2024 — 2026</span></div><div class="science-symbol" aria-hidden="true"><i></i><i></i><i></i><i></i></div><p class="tiny-label">AGENTIC AI / SCIENTIFIC RESEARCH</p><h3>AI for<br>scientific discovery.</h3><p>Led agentic AI projects for scientific research, guiding technical direction and hands-on development through delivery.</p><div class="card-footer"><span>Technical direction</span><span>Project delivery</span></div></article>
+      <div class="hero-art">
+        <img src="./assets/agent-systems-cover.jpg" width="1448" height="1086" alt="" fetchpriority="high">
       </div>
     </section>
 
-    <section class="section wrap projects-section" id="projects">
-      <div class="section-heading"><div><p class="eyebrow">02 / PUBLIC PROJECTS</p><h2>Built. Tested. Shared.</h2></div><a class="text-link" href="https://github.com/segadamyan?tab=repositories" target="_blank" rel="noopener noreferrer">Explore GitHub <span aria-hidden="true">↗</span></a></div>
-      <div class="repo-controls"><div class="filters" role="group" aria-label="Filter public projects"><button class="filter active" data-filter="all" aria-pressed="true">All projects</button><button class="filter" data-filter="agents" aria-pressed="false">Agents & LLMs</button><button class="filter" data-filter="ml" aria-pressed="false">Machine learning</button><button class="filter" data-filter="engineering" aria-pressed="false">Engineering</button></div><label class="search"><span class="sr-only">Search public projects</span><svg aria-hidden="true" viewBox="0 0 20 20" fill="none"><circle cx="8" cy="8" r="5"/><path d="m12 12 5 5"/></svg><input id="repo-search" type="search" placeholder="Find a project" autocomplete="off"></label></div>
-      <p class="sr-only" id="repo-status" role="status" aria-live="polite"></p>
-      <div class="repo-grid" id="repo-grid">
-        <article class="repo" data-category="agents" data-search="agentic asr speech transcription python rag faiss llm"><span class="repo-category">AGENTS / SPEECH</span><h4>Agentic ASR</h4><p>Agents for transcription analysis, summarization, and retrieval, with persistent conversations and FAISS-based semantic search.</p><div class="repo-footer"><span>Python · LLMs · FAISS</span><a href="https://github.com/segadamyan/agentic-asr" target="_blank" rel="noopener noreferrer" aria-label="View Agentic ASR on GitHub">↗</a></div></article>
-        <article class="repo" data-category="agents" data-search="asos agent science orchestration multi agent python mcp benchmarks"><span class="repo-category">AGENTS / ORCHESTRATION</span><h4>ASOS Agent</h4><p>Multi-provider agent orchestration with specialist tools, MCP integration, and MMLU-Redux and HLE benchmark support.</p><div class="repo-footer"><span>Python · MCP · Evaluation</span><a href="https://github.com/segadamyan/asos-agent" target="_blank" rel="noopener noreferrer" aria-label="View ASOS Agent on GitHub">↗</a></div></article>
-        <article class="repo" data-category="agents engineering" data-search="moviemind angular flask postgresql llm movie tmdb"><span class="repo-category">LLMs / FULL STACK</span><h4>MovieMind</h4><p>A movie Q&A application connecting TMDb data, PostgreSQL, and LLM responses through an Angular and Flask stack.</p><div class="repo-footer"><span>Angular · Flask · PostgreSQL</span><a href="https://github.com/segadamyan/MovieMind" target="_blank" rel="noopener noreferrer" aria-label="View MovieMind on GitHub">↗</a></div></article>
-        <article class="repo" data-category="ml" data-search="amazon recommender pyspark als recommendation clustering"><span class="repo-category">ML / RECOMMENDATION</span><h4>Amazon Recommender</h4><p>A PySpark recommendation pipeline with ALS collaborative filtering, cross-validation, and user segmentation.</p><div class="repo-footer"><span>PySpark · ALS · K-means</span><a href="https://github.com/segadamyan/amazon-recommender" target="_blank" rel="noopener noreferrer" aria-label="View Amazon Recommender on GitHub">↗</a></div></article>
-        <article class="repo" data-category="ml" data-search="garbage classification tensorflow keras vgg16 computer vision transfer learning"><span class="repo-category">ML / COMPUTER VISION</span><h4>Garbage Classification</h4><p>Image classification experiments with VGG16 transfer learning, augmentation, fine-tuning, and evaluation.</p><div class="repo-footer"><span>TensorFlow · Keras · VGG16</span><a href="https://github.com/segadamyan/Garbage-Classification" target="_blank" rel="noopener noreferrer" aria-label="View Garbage Classification on GitHub">↗</a></div></article>
-        <article class="repo" data-category="ml" data-search="gmm kmeans clustering statistics algorithms numpy"><span class="repo-category">ML / STATISTICAL METHODS</span><h4>Clustering from scratch</h4><p>K-means and Gaussian mixture model implementations exploring clustering accuracy and computational efficiency.</p><div class="repo-footer"><span>Python · GMM · K-means</span><a href="https://github.com/segadamyan/GMM-KMeans-Cluster-Performance-Comparison" target="_blank" rel="noopener noreferrer" aria-label="View clustering comparison on GitHub">↗</a></div></article>
-        <article class="repo" data-category="ml" data-search="generative adversarial network gan tensorflow keras celeba"><span class="repo-category">ML / GENERATIVE MODELS</span><h4>Generative adversarial network</h4><p>A convolutional GAN experiment on CelebA, with a custom training loop and generated-image monitoring.</p><div class="repo-footer"><span>TensorFlow · Keras · GAN</span><a href="https://github.com/segadamyan/Generative-adversarial-network" target="_blank" rel="noopener noreferrer" aria-label="View Generative adversarial network on GitHub">↗</a></div></article>
-        <article class="repo" data-category="engineering" data-search="design patterns python software architecture"><span class="repo-category">ENGINEERING / FOUNDATIONS</span><h4>Design patterns in Python</h4><p>Implementations of software design patterns, connecting architecture concepts with readable Python examples.</p><div class="repo-footer"><span>Python · Software design</span><a href="https://github.com/segadamyan/Design-patterns" target="_blank" rel="noopener noreferrer" aria-label="View Design patterns on GitHub">↗</a></div></article>
+    <section class="wrap practice" id="expertise" aria-labelledby="expertise-title">
+      <h2 class="visually-hidden" id="expertise-title">Engineering focus</h2>
+      <div class="practice-grid">
+        <article class="focus-card">
+          <h3>Agent systems</h3>
+          <p>Multi-provider orchestration, specialist routing, approvals and recovery.</p>
+        </article>
+        <article class="focus-card">
+          <h3>Retrieval &amp; MCP</h3>
+          <p>Semantic search, reranking, source grounding and typed tools.</p>
+        </article>
+        <article class="focus-card">
+          <h3>Evaluation &amp; traces</h3>
+          <p>Outcome checks, benchmark runners, execution traces and cost.</p>
+        </article>
+        <article class="focus-card" id="model-serving">
+          <h3>Model serving</h3>
+          <p>Hosted a quantized Qwen language model with vLLM in previous work.</p>
+        </article>
       </div>
-      <p class="empty-state" id="empty-state" hidden>No projects match. Try another search or category.</p>
     </section>
 
-    <section class="experience-section" id="experience"><div class="wrap section">
-      <div class="section-heading"><div><p class="eyebrow">03 / EXPERIENCE</p><h2>The journey,<br>so far.</h2></div><p>A foundation in software. A focus on AI.<br>A growing responsibility for what comes next.</p></div>
-      <div class="timeline">
-        <article class="job"><div class="job-date"><span class="status-dot"></span> Apr 2026 — Present</div><div class="job-company"><h3>Cisco</h3><span>Current role</span></div><div class="job-detail"><h4>Senior Software Engineer <span>· Agentic AI</span></h4><p>Leading agentic AI projects for engineering teams, from technical direction and system design to hands-on implementation and delivery.</p><div class="job-tags"><span>Project leadership</span><span>Agentic AI</span><span>System design</span></div></div></article>
-        <article class="job"><div class="job-date">Dec 2024 — Apr 2026</div><div class="job-company"><h3>DeepOrigin</h3><span>Scientific AI</span></div><div class="job-detail"><h4>Software | Agentic AI Engineer</h4><p>Led AI agent projects for scientific research and discovery, combining technical direction with software development and project delivery.</p><div class="job-tags"><span>Project leadership</span><span>Research AI</span><span>Software delivery</span></div></div></article>
-        <article class="job"><div class="job-date">Jul 2023 — Dec 2024</div><div class="job-company"><h3>Cisco</h3><span>Earlier role</span></div><div class="job-detail"><h4>Software Engineer</h4><p>Built backend services, analytics, and automation for engineering teams, with a focus on reliable APIs and deployment.</p><div class="job-tags"><span>Python</span><span>Backend engineering</span><span>Automation</span></div></div></article>
-        <article class="job"><div class="job-date">2021 — Jul 2023</div><div class="job-company"><h3>Synergy</h3><span>International Systems</span></div><div class="job-detail"><h4>Software Engineer</h4><p>Developed enterprise applications and services in R&D, collaborating across product, QA, and DevOps teams.</p><div class="job-tags"><span>Microservices</span><span>REST APIs</span><span>Databases</span></div></div></article>
+    <section class="wrap section" id="work" aria-labelledby="work-title">
+      <div class="section-head">
+        <div>
+          <h2 id="work-title">Selected case studies<span>.</span></h2>
+          <p>Project goals, system design, and the parts I built.</p>
+        </div>
+        <a class="text-link" href="#projects">Browse the project archive <span aria-hidden="true">↓</span></a>
       </div>
-    </div></section>
+      <div class="case-grid">
+        <article class="case-study" id="case-tax-mcp">
+          <p class="case-meta">Retrieval · MCP</p>
+          <h3>Armenian Tax MCP</h3>
+          <p class="case-intro">The date matters when looking up an amended law. I built a read-only MCP service that helps agents find the applicable text and link to an official edition.</p>
+            <ol class="case-flow" role="list">
+            <li>Ask in Armenian</li>
+            <li>Find dated provisions</li>
+            <li>Open the source</li>
+          </ol>
+          <dl class="case-facts">
+            <div><dt>What it does</dt><dd>Searches the Armenian Tax Code and returns the article, relevant part or point, and edition-specific citation.</dd></div>
+            <div><dt>How it works</dt><dd>Indexes official ARLIS editions in SQLite. Search returns ranked excerpts, and article lookup retrieves the surrounding text. The service reports gaps in date coverage.</dd></div>
+            <div><dt>What I contributed</dt><dd>Built the ingestion, Armenian full-text search and MCP tools. Added parser, retrieval and client integration checks.</dd></div>
+          </dl>
+          <div class="case-links">
+            <a href="https://github.com/segadamyan/armenian-tax-mcp">View Armenian Tax MCP on GitHub</a>
+          </div>
+        </article>
 
-    <section class="section wrap" id="about">
-      <div class="section-heading"><div><p class="eyebrow">04 / EXPERTISE</p><h2>Curious by nature.<br>Engineer by practice.</h2></div><p>Connecting AI, software, and the people who turn an idea into a working system.</p></div>
-      <div class="knowledge-grid"><article><span class="knowledge-number">01</span><h3>Agentic AI</h3><p>Multi-agent systems · MCP<br>RAG & semantic retrieval<br>Agent evaluation<br>OpenAI · Anthropic · Gemini</p></article><article><span class="knowledge-number">02</span><h3>Software</h3><p>Python · FastAPI · Flask<br>Angular · React · TypeScript<br>Java / Spring · REST APIs<br>System design & testing</p></article><article><span class="knowledge-number">03</span><h3>Data & ML</h3><p>PyTorch · TensorFlow · Keras<br>PySpark · FAISS<br>SQL & NoSQL databases<br>Statistical modeling</p></article><article><span class="knowledge-number">04</span><h3>Delivery</h3><p>Project leadership<br>Technical direction<br>Docker · AWS · CI/CD<br>Cross-functional collaboration</p></article></div>
+        <article class="case-study" id="case-asos">
+          <p class="case-meta">Agent orchestration · Evaluation</p>
+          <h3>ASOS Agent</h3>
+          <p class="case-intro">ASOS lets engineers run the same reasoning benchmarks across model providers in a framework with specialist agents and tools.</p>
+            <ol class="case-flow" role="list">
+            <li>Route the task</li>
+            <li>Run specialists and tools</li>
+            <li>Record results</li>
+          </ol>
+          <dl class="case-facts">
+            <div><dt>What it does</dt><dd>Routes tasks to mathematics, science and coding specialists. It supports multiple model providers and discovers tools through MCP.</dd></div>
+            <div><dt>How it works</dt><dd>An orchestrator delegates work to configured specialists. The benchmark runners record answers, timing, tool calls and errors for comparison.</dd></div>
+            <div><dt>What I contributed</dt><dd>Integrated Humanity’s Last Exam, extended the MMLU-Redux runner, and added instrumentation for benchmark runs.</dd></div>
+          </dl>
+          <div class="case-links">
+            <a href="https://github.com/segadamyan/asos-agent">View ASOS Agent on GitHub</a>
+            <a href="https://github.com/segadamyan/asos-agent/commit/43c7570">View benchmark instrumentation</a>
+          </div>
+        </article>
+
+        <article class="case-study" id="case-agentic-asr">
+          <p class="case-meta">Transcript analysis · RAG</p>
+          <h3>Agentic ASR</h3>
+          <p class="case-intro">Long speech transcripts are difficult to search by hand. This project helps users find, summarize and ask questions about existing transcripts.</p>
+            <ol class="case-flow" role="list">
+            <li>Load existing transcripts</li>
+            <li>Retrieve and rerank passages</li>
+            <li>Answer or summarize</li>
+          </ol>
+          <dl class="case-facts">
+            <div><dt>What it does</dt><dd>Supports transcript search and analysis in persistent conversations, as well as correction and translation workflows.</dd></div>
+            <div><dt>How it works</dt><dd>A FAISS index retrieves relevant passages. The reranker orders those passages before they reach the analysis agent.</dd></div>
+            <div><dt>What I contributed</dt><dd>Added semantic search, reranking and model-based checks for transcript correction and translation.</dd></div>
+          </dl>
+          <div class="case-links">
+            <a href="https://github.com/segadamyan/agentic-asr">View Agentic ASR on GitHub</a>
+            <a href="https://github.com/segadamyan/agentic-asr/commit/c2fb618">View retrieval and reranking</a>
+          </div>
+        </article>
+      </div>
     </section>
 
-    <section class="education-section wrap section" id="education">
-      <div class="section-heading"><div><p class="eyebrow">05 / EDUCATION & LEARNING</p><h2>Always a student.</h2></div><p>Computer science, applied statistics, and a habit of learning by building.</p></div>
-      <div class="education-grid"><div class="degree-list"><article class="degree"><span class="degree-year">2024 — 2026</span><h3>Applied Statistics & Data Science</h3><p>Master of Science · Yerevan State University</p></article><article class="degree"><span class="degree-year">2020 — 2024</span><h3>Computer Science</h3><p>Bachelor of Science · Yerevan State University</p><span class="degree-note">GPA 18.5/20 · Final project: image classification using deep neural networks</span></article></div><aside class="learning"><h3>Continued learning</h3><ul><li><span>Deep learning</span><small>NVIDIA Deep Learning Institute</small></li><li><span>Backend development & cloud</span><small>Meta · AWS · Coursera</small></li><li><span>Data engineering & analysis</span><small>Big Data with PySpark · Advanced SQL · DataCamp</small></li><li><span>Python & full-stack development</span><small>Armenian Code Academy · Synergy Academy</small></li></ul></aside></div>
-      <div class="languages"><span class="tiny-label">LANGUAGES</span><p>Armenian <span>Native</span></p><p>English <span>Advanced</span></p><p>Russian <span>Advanced</span></p></div>
+    <section class="experience section" id="experience" aria-labelledby="experience-title">
+      <div class="wrap experience-grid">
+        <div class="experience-intro">
+          <h2 id="experience-title">Professional<br> experience<span>.</span></h2>
+          <p>I’ve led agentic AI projects in engineering and scientific research. My earlier work focused on backend systems, analytics, and enterprise applications.</p>
+          <div class="experience-notes">
+            <h3>Selected contributions</h3>
+            <dl>
+              <div><dt>Agent workflow controls</dt><dd>Built plan approval and added regression coverage for recovery after a tool call.</dd></div>
+              <div><dt>Grounded engineering assistance</dt><dd>Improved knowledge retrieval and built evaluation tooling that checks generated artifacts.</dd></div>
+              <div><dt>Agent observability</dt><dd>Built an execution graph to make agent runs easier to inspect.</dd></div>
+            </dl>
+          </div>
+        </div>
+        <ol class="timeline" role="list" aria-label="Career timeline">
+          <li class="role">
+            <article>
+              <div class="role-meta"><span class="role-company">Cisco</span><span class="role-dates">Apr 2026–present</span></div>
+              <h3>Senior Software Engineer, Agentic AI</h3>
+              <p class="role-summary">I lead agentic AI projects that support complex engineering workflows.</p>
+              <ul class="role-work">
+                <li>Set technical direction and design agent systems around engineering needs.</li>
+                <li>Contribute hands-on to implementation, workflow evaluation and delivery.</li>
+              </ul>
+            </article>
+          </li>
+
+          <li class="role">
+            <article>
+              <div class="role-meta"><span class="role-company">DeepOrigin</span><span class="role-dates">Dec 2024–Apr 2026</span></div>
+              <h3>Software / Agentic AI Engineer</h3>
+              <p class="role-summary">I led agent projects for scientific research and discovery.</p>
+              <ul class="role-work">
+                <li>Set technical direction and designed software to support research workflows.</li>
+                <li>Developed agent software and guided the work through delivery.</li>
+              </ul>
+            </article>
+          </li>
+
+          <li class="role">
+            <article>
+              <div class="role-meta"><span class="role-company">Cisco</span><span class="role-dates">Jul 2023–Dec 2024</span></div>
+              <h3>Software Engineer</h3>
+              <p class="role-summary">My earlier Cisco role focused on backend systems for engineering teams.</p>
+              <ul class="role-work">
+                <li>Built backend services and APIs, with attention to reliability and deployment.</li>
+                <li>Developed analytics and automation for engineering workflows.</li>
+              </ul>
+            </article>
+          </li>
+
+          <li class="role">
+            <article>
+              <div class="role-meta"><span class="role-company">Synergy International Systems</span><span class="role-dates">2021–Jul 2023</span></div>
+              <h3>Software Engineer</h3>
+              <p class="role-summary">I developed enterprise software in R&amp;D.</p>
+              <ul class="role-work">
+                <li>Built microservices and REST APIs for applications that use databases.</li>
+                <li>Collaborated with product, QA and DevOps on development and delivery.</li>
+              </ul>
+            </article>
+          </li>
+        </ol>
+      </div>
     </section>
 
-    <section class="contact-section wrap" id="contact"><div class="contact-top"><p class="eyebrow"><span class="status-dot"></span> LET’S CONNECT</p><span class="tiny-label">YEREVAN, ARMENIA / WORLDWIDE</span></div><div class="contact-main"><h2>Great things start<br>with a <span>conversation.</span></h2><a class="contact-arrow" href="mailto:adamyanssergey@gmail.com" aria-label="Email Sergey Adamyan">↗</a></div><div class="contact-bottom"><a class="email-link" href="mailto:adamyanssergey@gmail.com">adamyanssergey@gmail.com</a><div><a href="https://github.com/segadamyan" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/sergey-adamyan/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><button id="print-profile" type="button">Print profile ↗</button></div></div></section>
+    <section class="wrap section project-archive" id="projects" aria-labelledby="projects-title">
+      <div class="section-head">
+        <div>
+          <h2 id="projects-title">Project archive<span>.</span></h2>
+          <p>Explore my public GitHub repositories, including projects, experiments, coursework, and forks.</p>
+        </div>
+        <a class="text-link" href="https://github.com/segadamyan?tab=repositories">All repositories on GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="archive-controls" id="archive-controls" hidden>
+        <label class="archive-search">
+          <span class="visually-hidden">Search projects by name or technology</span>
+          <span class="search-icon" aria-hidden="true"></span>
+          <input type="search" id="repo-search" placeholder="Search projects or technologies">
+        </label>
+        <div class="archive-filters" role="group" aria-label="Filter projects by category">
+          <button type="button" class="filter" data-filter="all" aria-pressed="true" aria-controls="repo-list">All</button>
+          <button type="button" class="filter" data-filter="agents" aria-pressed="false" aria-controls="repo-list">Agents &amp; LLMs</button>
+          <button type="button" class="filter" data-filter="ml" aria-pressed="false" aria-controls="repo-list">Machine learning</button>
+          <button type="button" class="filter" data-filter="software" aria-pressed="false" aria-controls="repo-list">Software</button>
+          <button type="button" class="filter" data-filter="coursework" aria-pressed="false" aria-controls="repo-list">Coursework</button>
+          <button type="button" class="filter" data-filter="forks" aria-pressed="false" aria-controls="repo-list">Forks</button>
+        </div>
+      </div>
+      <div class="archive-meta">
+        <p id="repo-status" role="status">36 public repositories</p>
+        <span>Reviewed <time datetime="2026-12-15">December 2026</time></span>
+      </div>
+      <p class="empty-state" id="empty-state" hidden>No projects match these filters. <button type="button" id="reset-filters">Show all projects</button></p>
+      <div class="repo-grid" id="repo-list">
+        <details class="repo" id="repo-armenian-tax-mcp" data-category="agents" data-repo="armenian-tax-mcp">
+          <summary>
+            <span class="repo-heading"><strong>Armenian Tax Code MCP</strong><span class="repo-blurb">Read-only Armenian tax code search with edition-specific citations.</span></span>
+            <span class="repo-kind">Public project</span>
+            <span class="repo-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="repo-content">
+            <p>The server indexes official ARLIS editions in SQLite FTS5 and exposes MCP tools for Armenian-language search and article lookup. Results report the edition, date coverage, and a source link for verification.</p>
+            <ul class="stack" role="list"><li>Python</li><li>MCP</li><li>SQLite FTS5</li><li>ARLIS</li></ul>
+            <a class="text-link" href="https://github.com/segadamyan/armenian-tax-mcp">Open GitHub repository <span class="visually-hidden">for Armenian Tax Code MCP</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </details>
+        <details class="repo" id="repo-asos-agent" data-category="agents" data-repo="asos-agent">
+          <summary>
+            <span class="repo-heading"><strong>ASOS Agent</strong><span class="repo-blurb">Multi-provider agent orchestration for specialist and scientific tasks.</span></span>
+            <span class="repo-kind">Public project</span>
+            <span class="repo-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="repo-content">
+            <p>The system routes tasks to specialist agents, discovers tools through MCP, and runs MMLU-Redux and Humanity’s Last Exam evaluations. My contributions include benchmark metrics and error analysis, along with desktop interaction prototypes for OpenAI and Gemini.</p>
+            <ul class="stack" role="list"><li>Python</li><li>MCP</li><li>Multi-agent systems</li><li>Agent evaluation</li></ul>
+            <a class="text-link" href="https://github.com/segadamyan/asos-agent">Open GitHub repository <span class="visually-hidden">for ASOS Agent</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </details>
+        <details class="repo" id="repo-agentic-asr" data-category="agents" data-repo="agentic-asr">
+          <summary>
+            <span class="repo-heading"><strong>Agentic ASR</strong><span class="repo-blurb">LLM-powered search, correction, and analysis of existing speech transcripts.</span></span>
+            <span class="repo-kind">Public project</span>
+            <span class="repo-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="repo-content">
+            <p>The application maintains conversations and indexes transcripts in FAISS. I added semantic retrieval, configurable reranking, and LLM validators for transcript correction and translation.</p>
+            <ul class="stack" role="list"><li>Python</li><li>FAISS</li><li>RAG</li><li>Reranking</li></ul>
+            <a class="text-link" href="https://github.com/segadamyan/agentic-asr">Open GitHub repository <span class="visually-hidden">for Agentic ASR</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </details>
+        <details class="repo" id="repo-moviemind" data-category="agents" data-repo="MovieMind">
+          <summary>
+            <span class="repo-heading"><strong>MovieMind</strong><span class="repo-blurb">Full-stack movie Q&amp;A that combines TMDb data with LLM responses.</span></span>
+            <span class="repo-kind">Public project</span>
+            <span class="repo-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="repo-content">
+            <p>The application imports movie records from TMDb into PostgreSQL and uses prompt engineering to answer questions. The repository includes an Angular frontend, a Flask backend, and a Docker Compose setup.</p>
+            <ul class="stack" role="list"><li>Angular</li><li>Flask</li><li>PostgreSQL</li><li>Docker</li><li>TMDb</li></ul>
+            <a class="text-link" href="https://github.com/segadamyan/MovieMind">Open GitHub repository <span class="visually-hidden">for MovieMind</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </details>
+        <details class="repo" id="repo-amazon-recommender" data-category="ml" data-repo="amazon-recommender">
+          <summary>
+            <span class="repo-heading"><strong>Amazon Beauty Recommender</strong><span class="repo-blurb">PySpark recommendations and user segmentation on Amazon Beauty data.</span></span>
+            <span class="repo-kind">Public project</span>
+            <span class="repo-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="repo-content">
+            <p>The pipeline processes product interactions, tunes an ALS collaborative-filtering model through cross-validation, and generates recommendations. It also includes user clustering and separate evaluation and analysis modules.</p>
+            <ul class="stack" role="list"><li>Python</li><li>PySpark</li><li>ALS</li><li>K-means</li></ul>
+            <a class="text-link" href="https://github.com/segadamyan/amazon-recommender">Open GitHub repository <span class="visually-hidden">for Amazon Beauty Recommender</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </details>
+        <details class="repo" id="repo-garbage-classification" data-category="ml" data-repo="Garbage-Classification">
+          <summary>
+            <span class="repo-heading"><strong>Waste Image Classification</strong><span class="repo-blurb">Image classification with VGG16 transfer learning and fine-tuning.</span></span>
+            <span class="repo-kind">ML experiment</span>
+            <span class="repo-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="repo-content">
+            <p>The notebook preprocesses and augments images, trains a classifier with a pretrained VGG16 base, and selectively unfreezes layers for fine-tuning. It includes evaluation of the resulting image classifier.</p>
+            <ul class="stack" role="list"><li>Jupyter</li><li>TensorFlow</li><li>Keras</li><li>VGG16</li></ul>
+            <a class="text-link" href="https://github.com/segadamyan/Garbage-Classification">Open GitHub repository <span class="visually-hidden">for Waste Image Classification</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </details>
+        <details class="repo" id="repo-driver-drowsiness-detection" data-category="ml" data-repo="Driver-Drowsiness-Detection">
+          <summary>
+            <span class="repo-heading"><strong>Driver Drowsiness Detection</strong><span class="repo-blurb">A computer vision prototype that applies a trained model to video frames.</span></span>
+            <span class="repo-kind">University project</span>
+            <span class="repo-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="repo-content">
+            <p>The repository includes a training notebook, saved Keras model, and Python runtime that processes frames with OpenCV. It also includes a Haar cascade for the detection pipeline.</p>
+            <ul class="stack" role="list"><li>Python</li><li>OpenCV</li><li>TensorFlow</li><li>Keras</li></ul>
+            <a class="text-link" href="https://github.com/segadamyan/Driver-Drowsiness-Detection">Open GitHub repository <span class="visually-hidden">for Driver Drowsiness Detection</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </details>
+        <details class="repo" id="repo-generative-adversarial-network" data-category="ml" data-repo="Generative-adversarial-network">
+          <summary>
+            <span class="repo-heading"><strong>Convolutional GAN</strong><span class="repo-blurb">A convolutional GAN notebook trained on CelebA face images.</span></span>
+            <span class="repo-kind">ML experiment</span>
+            <span class="repo-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="repo-content">
+            <p>The notebook builds a convolutional generator and discriminator in Keras and alternates their optimization in a custom training loop. It generates sample images during training.</p>
+            <ul class="stack" role="list"><li>Jupyter</li><li>TensorFlow</li><li>Keras</li><li>GAN</li><li>CelebA</li></ul>
+            <a class="text-link" href="https://github.com/segadamyan/Generative-adversarial-network">Open GitHub repository <span class="visually-hidden">for Convolutional GAN</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </details>
+        <details class="repo" id="repo-variational-autoencoder" data-category="ml" data-repo="Variational-autoencoder">
+          <summary>
+            <span class="repo-heading"><strong>Variational Autoencoder</strong><span class="repo-blurb">A notebook experiment in generative modeling with a variational autoencoder.</span></span>
+            <span class="repo-kind">ML experiment</span>
+            <span class="repo-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="repo-content">
+            <p>The repository contains an image-generation notebook for exploring variational autoencoding.</p>
+            <ul class="stack" role="list"><li>Jupyter</li><li>Variational autoencoders</li></ul>
+            <a class="text-link" href="https://github.com/segadamyan/Variational-autoencoder">Open GitHub repository <span class="visually-hidden">for Variational Autoencoder</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </details>
+        <details class="repo" id="repo-movie-review-generation" data-category="ml" data-repo="Movie-Review-Generation">
+          <summary>
+            <span class="repo-heading"><strong>Movie Review Generation</strong><span class="repo-blurb">A model notebook and Flask interface for a movie-review generation experiment.</span></span>
+            <span class="repo-kind">ML experiment</span>
+            <span class="repo-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="repo-content">
+            <p>The project includes a model notebook, saved model files, a Flask app, and HTML templates for using the experiment through a browser.</p>
+            <ul class="stack" role="list"><li>Python</li><li>Jupyter</li><li>Flask</li></ul>
+            <a class="text-link" href="https://github.com/segadamyan/Movie-Review-Generation">Open GitHub repository <span class="visually-hidden">for Movie Review Generation</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </details>
+        <details class="repo" id="repo-aichatbot" data-category="agents" data-repo="AIChatbot">
+          <summary>
+            <span class="repo-heading"><strong>Intent Classification Chatbot</strong><span class="repo-blurb">A Python chatbot trained on predefined conversation intents.</span></span>
+            <span class="repo-kind">Prototype</span>
+            <span class="repo-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="repo-content">
+            <p>The training code uses NLTK and a small Keras neural network to classify inputs into intents. The repository includes intent data, a saved model, and chatbot application code.</p>
+            <ul class="stack" role="list"><li>Python</li><li>NLTK</li><li>Keras</li><li>Intent classification</li></ul>
+            <a class="text-link" href="https://github.com/segadamyan/AIChatbot">Open GitHub repository <span class="visually-hidden">for Intent Classification Chatbot</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </details>
+        <details class="repo" id="repo-aichatbot-using-api" data-category="agents" data-repo="AIChatbot-using-API">
+          <summary>
+            <span class="repo-heading"><strong>Desktop Chatbot Client</strong><span class="repo-blurb">A C# desktop chat application with local AI and OpenAI integration code.</span></span>
+            <span class="repo-kind">Prototype</span>
+            <span class="repo-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="repo-content">
+            <p>The Visual Studio solution includes chat forms, message components, and separate classes for the local AI and OpenAI integrations.</p>
+            <ul class="stack" role="list"><li>C#</li><li>Windows Forms</li><li>OpenAI</li></ul>
+            <a class="text-link" href="https://github.com/segadamyan/AIChatbot-using-API">Open GitHub repository <span class="visually-hidden">for Desktop Chatbot Client</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </details>
+        <details class="repo" id="repo-design-patterns" data-category="software" data-repo="Design-patterns">
+          <summary>
+            <span class="repo-heading"><strong>Design Patterns in Python</strong><span class="repo-blurb">Python examples of reusable object-oriented design patterns.</span></span>
+            <span class="repo-kind">Engineering examples</span>
+            <span class="repo-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="repo-content">
+            <p>Code examples are organized into behavioral, creational, and structural patterns for study and reference.</p>
+            <ul class="stack" role="list"><li>Python</li><li>Software design</li></ul>
+            <a class="text-link" href="https://github.com/segadamyan/Design-patterns">Open GitHub repository <span class="visually-hidden">for Design Patterns in Python</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </details>
+        <details class="repo" id="repo-segadamyan-github-io" data-category="software" data-repo="segadamyan.github.io">
+          <summary>
+            <span class="repo-heading"><strong>Personal Portfolio</strong><span class="repo-blurb">The source repository for this engineering portfolio on GitHub Pages.</span></span>
+            <span class="repo-kind">Portfolio site</span>
+            <span class="repo-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="repo-content">
+            <p>The website presents selected projects, career experience, and education. It is published on GitHub Pages through GitHub Actions.</p>
+            <ul class="stack" role="list"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>GitHub Pages</li></ul>
+            <a class="text-link" href="https://github.com/segadamyan/segadamyan.github.io">Open GitHub repository <span class="visually-hidden">for Personal Portfolio</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </details>
+        <details class="repo" id="repo-appartement" data-category="software" data-repo="appartement">
+          <summary>
+            <span class="repo-heading"><strong>Apartment Design Gallery</strong><span class="repo-blurb">An HTML gallery for browsing apartment design renders by room.</span></span>
+            <span class="repo-kind">Personal website</span>
+            <span class="repo-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="repo-content">
+            <p>The repository pairs a static HTML gallery with room-specific design visualizations for the apartment.</p>
+            <ul class="stack" role="list"><li>HTML</li><li>Static website</li></ul>
+            <a class="text-link" href="https://github.com/segadamyan/appartement">Open GitHub repository <span class="visually-hidden">for Apartment Design Gallery</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </details>
+        <details class="repo" id="repo-garik-and-ani" data-category="software" data-repo="garik-and-ani">
+          <summary>
+            <span class="repo-heading"><strong>Event Microsite</strong><span class="repo-blurb">A static event website with custom styling and media.</span></span>
+            <span class="repo-kind">Personal website</span>
+            <span class="repo-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="repo-content">
+            <p>The microsite combines HTML, CSS, JavaScript, and bundled fonts and media in a static page.</p>
+            <ul class="stack" role="list"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            <a class="text-link" href="https://github.com/segadamyan/garik-and-ani">Open GitHub repository <span class="visually-hidden">for Event Microsite</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </details>
+        <details class="repo" id="repo-datavisualization" data-category="coursework" data-repo="DataVisualization">
+          <summary>
+            <span class="repo-heading"><strong>Applied Statistics Data Visualization</strong><span class="repo-blurb">An interactive visualization dashboard for YSU’s ASDS program.</span></span>
+            <span class="repo-kind">YSU course project</span>
+            <span class="repo-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="repo-content">
+            <p>The dashboard uses Dash and Plotly to present an overview and detailed chart views. Its dependencies also include pandas and SciPy.</p>
+            <ul class="stack" role="list"><li>Python</li><li>Dash</li><li>Plotly</li><li>pandas</li></ul>
+            <a class="text-link" href="https://github.com/segadamyan/DataVisualization">Open GitHub repository <span class="visually-hidden">for Applied Statistics Data Visualization</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </details>
+        <details class="repo" id="repo-meta-backend" data-category="coursework" data-repo="meta-backend">
+          <summary>
+            <span class="repo-heading"><strong>Little Lemon Backend</strong><span class="repo-blurb">A Django REST backend for the Meta Back-End Developer capstone.</span></span>
+            <span class="repo-kind">Course capstone</span>
+            <span class="repo-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="repo-content">
+            <p>The project implements the Little Lemon application using Django and Django REST Framework. The repository includes authentication work, tests, and setup instructions.</p>
+            <ul class="stack" role="list"><li>Python</li><li>Django</li><li>Django REST Framework</li></ul>
+            <a class="text-link" href="https://github.com/segadamyan/meta-backend">Open GitHub repository <span class="visually-hidden">for Little Lemon Backend</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </details>
+        <details class="repo" id="repo-peps" data-category="coursework" data-repo="peps">
+          <summary>
+            <span class="repo-heading"><strong>PEPs Capstone</strong><span class="repo-blurb">A team capstone whose repository includes an application and presentation.</span></span>
+            <span class="repo-kind">Team capstone</span>
+            <span class="repo-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="repo-content">
+            <p>The Group 5 project includes an application entry point, model files, scripts, and a capstone presentation.</p>
+            <ul class="stack" role="list"><li>Python</li></ul>
+            <a class="text-link" href="https://github.com/segadamyan/peps">Open GitHub repository <span class="visually-hidden">for PEPs Capstone</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </details>
+        <details class="repo" id="repo-partial-differential-equations" data-category="coursework" data-repo="Partial-Differential-Equations">
+          <summary>
+            <span class="repo-heading"><strong>Partial Differential Equations</strong><span class="repo-blurb">A Jupyter notebook for exploring differential-equation simulation.</span></span>
+            <span class="repo-kind">Numerical notebook</span>
+            <span class="repo-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="repo-content">
+            <p>The published repository contains the project README and a single notebook named swing.ipynb.</p>
+            <ul class="stack" role="list"><li>Jupyter</li><li>Numerical methods</li></ul>
+            <a class="text-link" href="https://github.com/segadamyan/Partial-Differential-Equations">Open GitHub repository <span class="visually-hidden">for Partial Differential Equations</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </details>
+        <details class="repo" id="repo-asds-pyhton2" data-category="coursework" data-repo="ASDS-Pyhton2">
+          <summary>
+            <span class="repo-heading"><strong>ASDS Python II</strong><span class="repo-blurb">Two Python notebook assignments from the ASDS program.</span></span>
+            <span class="repo-kind">YSU coursework</span>
+            <span class="repo-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="repo-content">
+            <p>The repository preserves two homework submissions as Jupyter notebooks.</p>
+            <ul class="stack" role="list"><li>Python</li><li>Jupyter</li></ul>
+            <a class="text-link" href="https://github.com/segadamyan/ASDS-Pyhton2">Open GitHub repository <span class="visually-hidden">for ASDS Python II</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </details>
+        <details class="repo" id="repo-university" data-category="coursework" data-repo="University">
+          <summary>
+            <span class="repo-heading"><strong>University Programming Exercises</strong><span class="repo-blurb">A collection of university C# programming work.</span></span>
+            <span class="repo-kind">Coursework</span>
+            <span class="repo-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="repo-content">
+            <p>The repository organizes the exercises as a Visual Studio solution with project files.</p>
+            <ul class="stack" role="list"><li>C#</li><li>Visual Studio</li></ul>
+            <a class="text-link" href="https://github.com/segadamyan/University">Open GitHub repository <span class="visually-hidden">for University Programming Exercises</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </details>
+        <details class="repo" id="repo-tiktaktoe-ai" data-category="coursework" data-repo="TikTakToe-AI">
+          <summary>
+            <span class="repo-heading"><strong>Tic-Tac-Toe AI</strong><span class="repo-blurb">A small Python library exercise built around Tic-Tac-Toe.</span></span>
+            <span class="repo-kind">Programming exercise</span>
+            <span class="repo-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="repo-content">
+            <p>The repository contains a packaged Python library with project metadata and source files.</p>
+            <ul class="stack" role="list"><li>Python</li></ul>
+            <a class="text-link" href="https://github.com/segadamyan/TikTakToe-AI">Open GitHub repository <span class="visually-hidden">for Tic-Tac-Toe AI</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </details>
+        <details class="repo" id="repo-lla-poweriteration" data-category="coursework" data-repo="LLA-PowerIteration">
+          <summary>
+            <span class="repo-heading"><strong>Power Iteration</strong><span class="repo-blurb">A Python implementation of the power iteration method.</span></span>
+            <span class="repo-kind">Algorithm exercise</span>
+            <span class="repo-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="repo-content">
+            <p>The exercise implements the iterative numerical linear algebra method used to estimate a dominant eigenvector.</p>
+            <ul class="stack" role="list"><li>Python</li><li>Numerical linear algebra</li></ul>
+            <a class="text-link" href="https://github.com/segadamyan/LLA-PowerIteration">Open GitHub repository <span class="visually-hidden">for Power Iteration</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </details>
+        <details class="repo" id="repo-threading-python" data-category="coursework" data-repo="Threading-Python">
+          <summary>
+            <span class="repo-heading"><strong>Threading in Python</strong><span class="repo-blurb">Introductory examples of Python threading.</span></span>
+            <span class="repo-kind">Programming exercise</span>
+            <span class="repo-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="repo-content">
+            <p>The repository introduces threading through small Python examples intended for learning concurrency fundamentals.</p>
+            <ul class="stack" role="list"><li>Python</li><li>Threading</li></ul>
+            <a class="text-link" href="https://github.com/segadamyan/Threading-Python">Open GitHub repository <span class="visually-hidden">for Threading in Python</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </details>
+        <details class="repo" id="repo-bfs-dfs" data-category="coursework" data-repo="bfs-dfs">
+          <summary>
+            <span class="repo-heading"><strong>Breadth-First and Depth-First Search</strong><span class="repo-blurb">A small implementation of graph traversal algorithms.</span></span>
+            <span class="repo-kind">Algorithm exercise</span>
+            <span class="repo-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="repo-content">
+            <p>A single Python script demonstrates breadth-first and depth-first traversal.</p>
+            <ul class="stack" role="list"><li>Python</li><li>Graphs</li></ul>
+            <a class="text-link" href="https://github.com/segadamyan/bfs-dfs">Open GitHub repository <span class="visually-hidden">for Breadth-First and Depth-First Search</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </details>
+        <details class="repo" id="repo-dijsktra" data-category="coursework" data-repo="Dijsktra">
+          <summary>
+            <span class="repo-heading"><strong>Dijkstra’s Algorithm</strong><span class="repo-blurb">A Python exercise in shortest paths on a graph.</span></span>
+            <span class="repo-kind">Algorithm exercise</span>
+            <span class="repo-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="repo-content">
+            <p>The repository contains a short Python script for the Dijkstra graph algorithm.</p>
+            <ul class="stack" role="list"><li>Python</li><li>Graphs</li></ul>
+            <a class="text-link" href="https://github.com/segadamyan/Dijsktra">Open GitHub repository <span class="visually-hidden">for Dijkstra’s Algorithm</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </details>
+        <details class="repo" id="repo-floyd" data-category="coursework" data-repo="Floyd">
+          <summary>
+            <span class="repo-heading"><strong>Floyd Graph Algorithm</strong><span class="repo-blurb">A short Python exercise implementing Floyd’s graph algorithm.</span></span>
+            <span class="repo-kind">Algorithm exercise</span>
+            <span class="repo-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="repo-content">
+            <p>The implementation is contained in the repository’s main Python script.</p>
+            <ul class="stack" role="list"><li>Python</li><li>Graphs</li></ul>
+            <a class="text-link" href="https://github.com/segadamyan/Floyd">Open GitHub repository <span class="visually-hidden">for Floyd Graph Algorithm</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </details>
+        <details class="repo" id="repo-supersort" data-category="coursework" data-repo="SuperSort">
+          <summary>
+            <span class="repo-heading"><strong>SuperSort</strong><span class="repo-blurb">A compact Python sorting exercise.</span></span>
+            <span class="repo-kind">Algorithm exercise</span>
+            <span class="repo-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="repo-content">
+            <p>The project consists of a single sort.py file with a sorting class and swap helper.</p>
+            <ul class="stack" role="list"><li>Python</li><li>Sorting</li></ul>
+            <a class="text-link" href="https://github.com/segadamyan/SuperSort">Open GitHub repository <span class="visually-hidden">for SuperSort</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </details>
+        <details class="repo" id="repo-git-training" data-category="coursework" data-repo="git-training">
+          <summary>
+            <span class="repo-heading"><strong>Git Training</strong><span class="repo-blurb">A small repository for practicing Git workflows.</span></span>
+            <span class="repo-kind">Training exercise</span>
+            <span class="repo-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="repo-content">
+            <p>The repository contains a minimal Java program and an introductory README for Git practice.</p>
+            <ul class="stack" role="list"><li>Git</li><li>Java</li></ul>
+            <a class="text-link" href="https://github.com/segadamyan/git-training">Open GitHub repository <span class="visually-hidden">for Git Training</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </details>
+        <details class="repo" id="repo-homework" data-category="coursework" data-repo="homework">
+          <summary>
+            <span class="repo-heading"><strong>Python Level 1 Homework</strong><span class="repo-blurb">Early coursework for an introductory Python class.</span></span>
+            <span class="repo-kind">Coursework</span>
+            <span class="repo-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="repo-content">
+            <p>The materials are published as a small repository of Python Level 1 homework.</p>
+            <ul class="stack" role="list"><li>Python</li></ul>
+            <a class="text-link" href="https://github.com/segadamyan/homework">Open GitHub repository <span class="visually-hidden">for Python Level 1 Homework</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </details>
+        <details class="repo" id="repo-homeworkaca" data-category="coursework" data-repo="homeworkACA">
+          <summary>
+            <span class="repo-heading"><strong>ACA Homework Repository</strong><span class="repo-blurb">A small homework repository with a README and GitHub configuration.</span></span>
+            <span class="repo-kind">Course repository</span>
+            <span class="repo-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="repo-content">
+            <p>The public default branch contains a README and a .github directory.</p>
+            <ul class="stack" role="list"><li>GitHub</li></ul>
+            <a class="text-link" href="https://github.com/segadamyan/homeworkACA">Open GitHub repository <span class="visually-hidden">for ACA Homework Repository</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </details>
+        <details class="repo" id="repo-traveling-agent" data-category="software" data-repo="Traveling-agent">
+          <summary>
+            <span class="repo-heading"><strong>Traveling Agent</strong><span class="repo-blurb">A README-only repository for an early project idea.</span></span>
+            <span class="repo-kind">Documentation</span>
+            <span class="repo-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="repo-content">
+            <p>The public default branch contains one README.</p>
+            <ul class="stack" role="list"><li>Markdown</li></ul>
+            <a class="text-link" href="https://github.com/segadamyan/Traveling-agent">Open GitHub repository <span class="visually-hidden">for Traveling Agent</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </details>
+        <details class="repo" id="repo-gmm-kmeans-cluster-performance-comparison" data-category="forks" data-repo="GMM-KMeans-Cluster-Performance-Comparison">
+          <summary>
+            <span class="repo-heading"><strong>K-Means and Gaussian Mixture Comparison</strong><span class="repo-blurb">A comparative clustering study with implementations of K-means and Gaussian mixtures.</span></span>
+            <span class="repo-kind">Collaborative fork</span>
+            <span class="repo-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="repo-content">
+            <p>The original repository was created by Aram Bughdaryan. My contribution in this fork updates the comparison implementation.</p>
+            <ul class="stack" role="list"><li>Python</li><li>Jupyter</li><li>K-means</li><li>Gaussian mixtures</li></ul>
+            <a class="text-link" href="https://github.com/segadamyan/GMM-KMeans-Cluster-Performance-Comparison">Open GitHub repository <span class="visually-hidden">for K-Means and Gaussian Mixture Comparison</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </details>
+        <details class="repo" id="repo-asds-ci-cd" data-category="forks" data-repo="asds-ci-cd">
+          <summary>
+            <span class="repo-heading"><strong>ASDS CI/CD</strong><span class="repo-blurb">A fork of a course repository for CI/CD practice.</span></span>
+            <span class="repo-kind">Course fork</span>
+            <span class="repo-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="repo-content">
+            <p>The upstream exercise contains Python source and tests alongside a requirements file.</p>
+            <ul class="stack" role="list"><li>Python</li><li>CI/CD</li></ul>
+            <a class="text-link" href="https://github.com/segadamyan/asds-ci-cd">Open GitHub repository <span class="visually-hidden">for ASDS CI/CD</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </details>
+        <details class="repo" id="repo-design-patterns-2022s1l1" data-category="forks" data-repo="design-patterns-2022S1L1">
+          <summary>
+            <span class="repo-heading"><strong>Design Patterns Training Fork</strong><span class="repo-blurb">A fork of the Synergy training repository for design patterns.</span></span>
+            <span class="repo-kind">Course fork</span>
+            <span class="repo-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="repo-content">
+            <p>The fork preserves sample materials from the upstream design-patterns training repository.</p>
+            <ul class="stack" role="list"><li>Software design</li></ul>
+            <a class="text-link" href="https://github.com/segadamyan/design-patterns-2022S1L1">Open GitHub repository <span class="visually-hidden">for Design Patterns Training Fork</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section class="wrap section education" id="education" aria-labelledby="education-title">
+      <div class="section-head">
+        <div>
+          <h2 id="education-title">Education<span>.</span></h2>
+          <p>Yerevan State University</p>
+        </div>
+      </div>
+      <div class="education-grid">
+        <article class="degree">
+          <div class="degree-meta"><span class="degree-level">MS</span><span>2024–2026</span></div>
+          <h3>Applied Statistics &amp; Data Science</h3>
+          <p>YSU’s Statistics master’s specialization covers applied statistics, data engineering, machine learning and deep learning.</p>
+          <ul class="stack" role="list"><li>Applied statistics</li><li>Data engineering</li><li>Machine learning</li><li>Deep learning</li><li>NLP</li></ul>
+          <a class="text-link" href="https://www.ysu.am/en/node/56216">YSU 2024/25 program <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="degree">
+          <div class="degree-meta"><span class="degree-level">BS</span><span>2020–2024</span></div>
+          <h3>Computer Science</h3>
+          <p>Informatics and Applied Mathematics. GPA 18.5/20. My final project studied image classification with deep neural networks.</p>
+          <ul class="stack" role="list"><li>Algorithms</li><li>Programming</li><li>Databases</li><li>Modeling &amp; optimization</li></ul>
+          <a class="text-link" href="https://www.ysu.am/en/node/5359">YSU 2020/21 program <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+      <div class="learning">
+        <h3>Continued learning</h3>
+        <ul class="learning-list" role="list">
+          <li><strong>Deep learning</strong><span>NVIDIA Deep Learning Institute</span></li>
+          <li><strong>Backend &amp; cloud</strong><span>Meta · AWS · Coursera</span></li>
+          <li><strong>Data engineering &amp; analysis</strong><span>PySpark · Advanced SQL · DataCamp</span></li>
+          <li><strong>Python &amp; full-stack</strong><span>Armenian Code Academy · Synergy Academy</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="wrap contact-section" id="contact" aria-labelledby="contact-title">
+      <div>
+        <h2 id="contact-title">Get in touch<span>.</span></h2>
+        <p>Based in Yerevan, Armenia.</p>
+      </div>
+      <div class="contact-actions">
+        <a class="button button-lime" href="mailto:adamyanssergey@gmail.com">Email me <span aria-hidden="true">↗</span></a>
+        <a class="text-link" href="https://github.com/segadamyan">GitHub <span aria-hidden="true">↗</span></a>
+        <a class="text-link" href="https://www.linkedin.com/in/sergey-adamyan/">LinkedIn <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
   </main>
-  <footer class="site-footer wrap"><span>© <span id="year">2026</span> Sergey Adamyan</span><span>Thoughtfully built. Always evolving.</span><a href="#home">Back to top ↑</a></footer>
+
+  <footer class="wrap site-footer">
+    <span>Sergey Adamyan</span>
+    <div>
+      <button type="button" id="print-profile" hidden>Print <span aria-hidden="true">↗</span></button>
+      <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
 </body>
 </html>
