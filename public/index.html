@@ -3,18 +3,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Sergey Adamyan, Senior Software Engineer in Agentic AI. Browse public project case studies, engineering experience, and work in retrieval, evaluation, and model serving.">
+  <meta name="description" content="Sergey Adamyan, Senior Software Engineer in Agentic AI at Cisco. Case studies in agent orchestration, grounded retrieval, evaluations and model serving.">
   <meta name="theme-color" content="#f6f7f0">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Sergey Adamyan · Agentic AI Engineer">
-  <meta property="og:description" content="Agent systems, retrieval, model serving, and engineering case studies.">
+  <meta property="og:title" content="Sergey Adamyan · Senior Agentic AI Engineer">
+  <meta property="og:description" content="Case studies in agent orchestration, grounded retrieval, evaluations and model serving.">
   <meta property="og:url" content="https://segadamyan.github.io/">
   <meta property="og:image" content="https://segadamyan.github.io/assets/agent-systems-cover.jpg">
   <meta property="og:image:alt" content="A green ribbon traveling through a sculpture of layered acrylic and graphite fins">
-  <title>Sergey Adamyan · Agentic AI Engineer</title>
+  <title>Sergey Adamyan · Senior Agentic AI Engineer</title>
   <link rel="canonical" href="https://segadamyan.github.io/">
   <link rel="icon" type="image/svg+xml" href="./assets/mark.svg">
-  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./styles.css?v=3">
   <script defer src="./app.js"></script>
 </head>
 <body>
@@ -31,19 +31,19 @@
         <a href="#projects">Projects</a>
         <a href="#education">Education</a>
       </nav>
-      <a class="header-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+      <a class="header-contact" href="#contact">Contact <span class="icon-arrow icon-arrow-external" aria-hidden="true"></span></a>
     </div>
   </header>
 
   <main>
     <section class="wrap hero" aria-labelledby="content">
       <div class="hero-copy">
-        <p class="eyebrow hero-label"><span class="live-dot" aria-hidden="true"></span> Senior Agentic AI Engineer</p>
         <h1 id="content" tabindex="-1">Sergey<br> Adamyan<span>.</span></h1>
-        <p class="hero-summary">I lead agentic AI projects at Cisco. I build systems that retrieve evidence, use tools, and carry complex engineering workflows through to completion.</p>
+        <p class="hero-role">Senior Agentic AI Engineer</p>
+        <p class="hero-summary">I lead agentic AI projects at Cisco. My work spans source-grounded retrieval, human approval and recovery for agent workflows, and evaluations that check completed work.</p>
         <div class="hero-actions">
-          <a class="button button-dark" href="#work">Explore my work <span aria-hidden="true">↘</span></a>
-          <a class="text-link" href="#experience">Career timeline <span aria-hidden="true">↓</span></a>
+          <a class="button button-dark" href="#work">Read case studies <span class="icon-arrow icon-arrow-diagonal" aria-hidden="true"></span></a>
+          <a class="text-link" href="#experience">Career timeline <span class="icon-arrow icon-arrow-down" aria-hidden="true"></span></a>
         </div>
       </div>
       <div class="hero-art">
@@ -52,68 +52,48 @@
     </section>
 
     <section class="wrap practice" id="expertise" aria-labelledby="expertise-title">
-      <h2 class="visually-hidden" id="expertise-title">Engineering focus</h2>
-      <div class="practice-grid">
-        <article class="focus-card">
-          <h3>Agent systems</h3>
-          <p>Multi-provider orchestration, specialist routing, approvals and recovery.</p>
-        </article>
-        <article class="focus-card">
-          <h3>Retrieval &amp; MCP</h3>
-          <p>Semantic search, reranking, source grounding and typed tools.</p>
-        </article>
-        <article class="focus-card">
-          <h3>Evaluation &amp; traces</h3>
-          <p>Outcome checks, benchmark runners, execution traces and cost.</p>
-        </article>
-        <article class="focus-card" id="model-serving">
-          <h3>Model serving</h3>
-          <p>Hosted a quantized Qwen language model with vLLM in previous work.</p>
-        </article>
-      </div>
+      <h2 id="expertise-title">Engineering focus</h2>
+      <ul class="practice-grid" role="list">
+        <li class="focus-item">
+          <h3><a href="#case-asos">Agent orchestration <span class="icon-arrow icon-arrow-diagonal" aria-hidden="true"></span></a></h3>
+          <p>Specialist routing and tool discovery across model providers.</p>
+        </li>
+        <li class="focus-item">
+          <h3><a href="#case-tax-mcp">Grounded retrieval &amp; MCP <span class="icon-arrow icon-arrow-diagonal" aria-hidden="true"></span></a></h3>
+          <p>Search, reranking, and citations to the applicable source edition.</p>
+        </li>
+        <li class="focus-item">
+          <h3><a href="#agent-evaluation">Evaluation &amp; traces <span class="icon-arrow icon-arrow-diagonal" aria-hidden="true"></span></a></h3>
+          <p>Checks for generated artifacts, plus traces for diagnosing failures.</p>
+        </li>
+        <li class="focus-item">
+          <h3><a href="#model-serving">Model serving <span class="icon-arrow icon-arrow-diagonal" aria-hidden="true"></span></a></h3>
+          <p>Prior hands-on deployment of quantized Qwen with vLLM.</p>
+        </li>
+      </ul>
     </section>
 
     <section class="wrap section" id="work" aria-labelledby="work-title">
       <div class="section-head">
-        <div>
-          <h2 id="work-title">Selected case studies<span>.</span></h2>
-          <p>Project goals, system design, and the parts I built.</p>
-        </div>
-        <a class="text-link" href="#projects">Browse the project archive <span aria-hidden="true">↓</span></a>
+        <h2 id="work-title">Selected case studies<span>.</span></h2>
+        <a class="text-link" href="#projects">Browse the project archive <span class="icon-arrow icon-arrow-down" aria-hidden="true"></span></a>
       </div>
       <div class="case-grid">
-        <article class="case-study" id="case-tax-mcp">
-          <p class="case-meta">Retrieval · MCP</p>
-          <h3>Armenian Tax MCP</h3>
-          <p class="case-intro">The date matters when looking up an amended law. I built a read-only MCP service that helps agents find the applicable text and link to an official edition.</p>
-            <ol class="case-flow" role="list">
-            <li>Ask in Armenian</li>
-            <li>Find dated provisions</li>
-            <li>Open the source</li>
-          </ol>
-          <dl class="case-facts">
-            <div><dt>What it does</dt><dd>Searches the Armenian Tax Code and returns the article, relevant part or point, and edition-specific citation.</dd></div>
-            <div><dt>How it works</dt><dd>Indexes official ARLIS editions in SQLite. Search returns ranked excerpts, and article lookup retrieves the surrounding text. The service reports gaps in date coverage.</dd></div>
-            <div><dt>What I contributed</dt><dd>Built the ingestion, Armenian full-text search and MCP tools. Added parser, retrieval and client integration checks.</dd></div>
-          </dl>
-          <div class="case-links">
-            <a href="https://github.com/segadamyan/armenian-tax-mcp">View Armenian Tax MCP on GitHub</a>
+        <article class="case-study featured-case" id="case-asos" tabindex="-1" aria-labelledby="case-asos-title">
+          <div class="case-heading">
+            <h3 id="case-asos-title">ASOS Agent</h3>
+            <p class="case-meta">Agent orchestration · Evaluation</p>
+            <p class="case-intro">ASOS runs the same reasoning benchmarks across model providers in a framework with specialist agents and tools.</p>
           </div>
-        </article>
-
-        <article class="case-study" id="case-asos">
-          <p class="case-meta">Agent orchestration · Evaluation</p>
-          <h3>ASOS Agent</h3>
-          <p class="case-intro">ASOS lets engineers run the same reasoning benchmarks across model providers in a framework with specialist agents and tools.</p>
-            <ol class="case-flow" role="list">
+          <ol class="case-flow" role="list" aria-label="ASOS benchmark workflow">
             <li>Route the task</li>
             <li>Run specialists and tools</li>
             <li>Record results</li>
           </ol>
           <dl class="case-facts">
-            <div><dt>What it does</dt><dd>Routes tasks to mathematics, science and coding specialists. It supports multiple model providers and discovers tools through MCP.</dd></div>
-            <div><dt>How it works</dt><dd>An orchestrator delegates work to configured specialists. The benchmark runners record answers, timing, tool calls and errors for comparison.</dd></div>
-            <div><dt>What I contributed</dt><dd>Integrated Humanity’s Last Exam, extended the MMLU-Redux runner, and added instrumentation for benchmark runs.</dd></div>
+            <div class="case-contribution"><dt>What I built</dt><dd>Integrated Humanity’s Last Exam, extended the MMLU-Redux runner, and added instrumentation for benchmark runs.</dd></div>
+            <div><dt>Agent execution</dt><dd>An orchestrator routes tasks to mathematics, science, and coding specialists. The framework supports multiple model providers and discovers tools through MCP.</dd></div>
+            <div><dt>What the benchmarks record</dt><dd>Answers, timing, tool calls, and errors for comparison across runs.</dd></div>
           </dl>
           <div class="case-links">
             <a href="https://github.com/segadamyan/asos-agent">View ASOS Agent on GitHub</a>
@@ -121,19 +101,42 @@
           </div>
         </article>
 
-        <article class="case-study" id="case-agentic-asr">
-          <p class="case-meta">Transcript analysis · RAG</p>
-          <h3>Agentic ASR</h3>
-          <p class="case-intro">Long speech transcripts are difficult to search by hand. This project helps users find, summarize and ask questions about existing transcripts.</p>
-            <ol class="case-flow" role="list">
+        <article class="case-study" id="case-tax-mcp" tabindex="-1" aria-labelledby="case-tax-mcp-title">
+          <div class="case-heading">
+            <h3 id="case-tax-mcp-title">Armenian Tax MCP</h3>
+            <p class="case-meta">Retrieval · MCP</p>
+            <p class="case-intro">The date matters when looking up an amended law. I built a read-only MCP service that helps agents find the applicable text and link to an official edition.</p>
+          </div>
+          <ol class="case-flow" role="list" aria-label="Tax Code retrieval workflow">
+            <li>Ask in Armenian</li>
+            <li>Find dated provisions</li>
+            <li>Open the source</li>
+          </ol>
+          <dl class="case-facts">
+            <div class="case-contribution"><dt>What I built</dt><dd>Built the ingestion, Armenian full-text search, and MCP tools. Added parser, retrieval, and client integration checks.</dd></div>
+            <div><dt>What it does</dt><dd>Searches the Armenian Tax Code and returns the article, relevant part or point, and edition-specific citation.</dd></div>
+            <div><dt>How it works</dt><dd>Indexes official ARLIS editions in SQLite. Search returns ranked excerpts, and article lookup retrieves the surrounding text. The service reports gaps in date coverage.</dd></div>
+          </dl>
+          <div class="case-links">
+            <a href="https://github.com/segadamyan/armenian-tax-mcp">View Armenian Tax MCP on GitHub</a>
+          </div>
+        </article>
+
+        <article class="case-study" id="case-agentic-asr" tabindex="-1" aria-labelledby="case-agentic-asr-title">
+          <div class="case-heading">
+            <h3 id="case-agentic-asr-title">Agentic ASR</h3>
+            <p class="case-meta">Transcript analysis · RAG</p>
+            <p class="case-intro">Long speech transcripts are difficult to search by hand. This project helps users find, summarize, and ask questions about existing transcripts.</p>
+          </div>
+          <ol class="case-flow" role="list" aria-label="Transcript analysis workflow">
             <li>Load existing transcripts</li>
             <li>Retrieve and rerank passages</li>
             <li>Answer or summarize</li>
           </ol>
           <dl class="case-facts">
+            <div class="case-contribution"><dt>What I built</dt><dd>Added semantic search, reranking, and model-based checks for transcript correction and translation.</dd></div>
             <div><dt>What it does</dt><dd>Supports transcript search and analysis in persistent conversations, as well as correction and translation workflows.</dd></div>
             <div><dt>How it works</dt><dd>A FAISS index retrieves relevant passages. The reranker orders those passages before they reach the analysis agent.</dd></div>
-            <div><dt>What I contributed</dt><dd>Added semantic search, reranking and model-based checks for transcript correction and translation.</dd></div>
           </dl>
           <div class="case-links">
             <a href="https://github.com/segadamyan/agentic-asr">View Agentic ASR on GitHub</a>
@@ -152,8 +155,9 @@
             <h3>Selected contributions</h3>
             <dl>
               <div><dt>Agent workflow controls</dt><dd>Built plan approval and added regression coverage for recovery after a tool call.</dd></div>
-              <div><dt>Grounded engineering assistance</dt><dd>Improved knowledge retrieval and built evaluation tooling that checks generated artifacts.</dd></div>
-              <div><dt>Agent observability</dt><dd>Built an execution graph to make agent runs easier to inspect.</dd></div>
+              <div><dt>Grounded engineering assistance</dt><dd>Improved retrieval over engineering knowledge to support proposed actions.</dd></div>
+              <div id="agent-evaluation" tabindex="-1"><dt>Agent evaluation and observability</dt><dd>Built evaluation tooling that checks generated artifacts and an execution graph for inspecting agent runs.</dd></div>
+              <div id="model-serving" tabindex="-1"><dt>Quantized inference</dt><dd>Hosted a quantized Qwen language model with vLLM in previous work.</dd></div>
             </dl>
           </div>
         </div>
@@ -215,7 +219,7 @@
           <h2 id="projects-title">Project archive<span>.</span></h2>
           <p>Explore my public GitHub repositories, including projects, experiments, coursework, and forks.</p>
         </div>
-        <a class="text-link" href="https://github.com/segadamyan?tab=repositories">All repositories on GitHub <span aria-hidden="true">↗</span></a>
+        <a class="text-link" href="https://github.com/segadamyan?tab=repositories">All repositories on GitHub <span class="icon-arrow icon-arrow-external" aria-hidden="true"></span></a>
       </div>
       <div class="archive-controls" id="archive-controls" hidden>
         <label class="archive-search">
@@ -247,7 +251,7 @@
           <div class="repo-content">
             <p>The server indexes official ARLIS editions in SQLite FTS5 and exposes MCP tools for Armenian-language search and article lookup. Results report the edition, date coverage, and a source link for verification.</p>
             <ul class="stack" role="list"><li>Python</li><li>MCP</li><li>SQLite FTS5</li><li>ARLIS</li></ul>
-            <a class="text-link" href="https://github.com/segadamyan/armenian-tax-mcp">Open GitHub repository <span class="visually-hidden">for Armenian Tax Code MCP</span><span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://github.com/segadamyan/armenian-tax-mcp">Open GitHub repository <span class="visually-hidden">for Armenian Tax Code MCP</span><span class="icon-arrow icon-arrow-external" aria-hidden="true"></span></a>
           </div>
         </details>
         <details class="repo" id="repo-asos-agent" data-category="agents" data-repo="asos-agent">
@@ -259,7 +263,7 @@
           <div class="repo-content">
             <p>The system routes tasks to specialist agents, discovers tools through MCP, and runs MMLU-Redux and Humanity’s Last Exam evaluations. My contributions include benchmark metrics and error analysis, along with desktop interaction prototypes for OpenAI and Gemini.</p>
             <ul class="stack" role="list"><li>Python</li><li>MCP</li><li>Multi-agent systems</li><li>Agent evaluation</li></ul>
-            <a class="text-link" href="https://github.com/segadamyan/asos-agent">Open GitHub repository <span class="visually-hidden">for ASOS Agent</span><span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://github.com/segadamyan/asos-agent">Open GitHub repository <span class="visually-hidden">for ASOS Agent</span><span class="icon-arrow icon-arrow-external" aria-hidden="true"></span></a>
           </div>
         </details>
         <details class="repo" id="repo-agentic-asr" data-category="agents" data-repo="agentic-asr">
@@ -271,7 +275,7 @@
           <div class="repo-content">
             <p>The application maintains conversations and indexes transcripts in FAISS. I added semantic retrieval, configurable reranking, and LLM validators for transcript correction and translation.</p>
             <ul class="stack" role="list"><li>Python</li><li>FAISS</li><li>RAG</li><li>Reranking</li></ul>
-            <a class="text-link" href="https://github.com/segadamyan/agentic-asr">Open GitHub repository <span class="visually-hidden">for Agentic ASR</span><span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://github.com/segadamyan/agentic-asr">Open GitHub repository <span class="visually-hidden">for Agentic ASR</span><span class="icon-arrow icon-arrow-external" aria-hidden="true"></span></a>
           </div>
         </details>
         <details class="repo" id="repo-moviemind" data-category="agents" data-repo="MovieMind">
@@ -283,7 +287,7 @@
           <div class="repo-content">
             <p>The application imports movie records from TMDb into PostgreSQL and uses prompt engineering to answer questions. The repository includes an Angular frontend, a Flask backend, and a Docker Compose setup.</p>
             <ul class="stack" role="list"><li>Angular</li><li>Flask</li><li>PostgreSQL</li><li>Docker</li><li>TMDb</li></ul>
-            <a class="text-link" href="https://github.com/segadamyan/MovieMind">Open GitHub repository <span class="visually-hidden">for MovieMind</span><span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://github.com/segadamyan/MovieMind">Open GitHub repository <span class="visually-hidden">for MovieMind</span><span class="icon-arrow icon-arrow-external" aria-hidden="true"></span></a>
           </div>
         </details>
         <details class="repo" id="repo-amazon-recommender" data-category="ml" data-repo="amazon-recommender">
@@ -295,7 +299,7 @@
           <div class="repo-content">
             <p>The pipeline processes product interactions, tunes an ALS collaborative-filtering model through cross-validation, and generates recommendations. It also includes user clustering and separate evaluation and analysis modules.</p>
             <ul class="stack" role="list"><li>Python</li><li>PySpark</li><li>ALS</li><li>K-means</li></ul>
-            <a class="text-link" href="https://github.com/segadamyan/amazon-recommender">Open GitHub repository <span class="visually-hidden">for Amazon Beauty Recommender</span><span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://github.com/segadamyan/amazon-recommender">Open GitHub repository <span class="visually-hidden">for Amazon Beauty Recommender</span><span class="icon-arrow icon-arrow-external" aria-hidden="true"></span></a>
           </div>
         </details>
         <details class="repo" id="repo-garbage-classification" data-category="ml" data-repo="Garbage-Classification">
@@ -307,7 +311,7 @@
           <div class="repo-content">
             <p>The notebook preprocesses and augments images, trains a classifier with a pretrained VGG16 base, and selectively unfreezes layers for fine-tuning. It includes evaluation of the resulting image classifier.</p>
             <ul class="stack" role="list"><li>Jupyter</li><li>TensorFlow</li><li>Keras</li><li>VGG16</li></ul>
-            <a class="text-link" href="https://github.com/segadamyan/Garbage-Classification">Open GitHub repository <span class="visually-hidden">for Waste Image Classification</span><span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://github.com/segadamyan/Garbage-Classification">Open GitHub repository <span class="visually-hidden">for Waste Image Classification</span><span class="icon-arrow icon-arrow-external" aria-hidden="true"></span></a>
           </div>
         </details>
         <details class="repo" id="repo-driver-drowsiness-detection" data-category="ml" data-repo="Driver-Drowsiness-Detection">
@@ -319,7 +323,7 @@
           <div class="repo-content">
             <p>The repository includes a training notebook, saved Keras model, and Python runtime that processes frames with OpenCV. It also includes a Haar cascade for the detection pipeline.</p>
             <ul class="stack" role="list"><li>Python</li><li>OpenCV</li><li>TensorFlow</li><li>Keras</li></ul>
-            <a class="text-link" href="https://github.com/segadamyan/Driver-Drowsiness-Detection">Open GitHub repository <span class="visually-hidden">for Driver Drowsiness Detection</span><span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://github.com/segadamyan/Driver-Drowsiness-Detection">Open GitHub repository <span class="visually-hidden">for Driver Drowsiness Detection</span><span class="icon-arrow icon-arrow-external" aria-hidden="true"></span></a>
           </div>
         </details>
         <details class="repo" id="repo-generative-adversarial-network" data-category="ml" data-repo="Generative-adversarial-network">
@@ -331,7 +335,7 @@
           <div class="repo-content">
             <p>The notebook builds a convolutional generator and discriminator in Keras and alternates their optimization in a custom training loop. It generates sample images during training.</p>
             <ul class="stack" role="list"><li>Jupyter</li><li>TensorFlow</li><li>Keras</li><li>GAN</li><li>CelebA</li></ul>
-            <a class="text-link" href="https://github.com/segadamyan/Generative-adversarial-network">Open GitHub repository <span class="visually-hidden">for Convolutional GAN</span><span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://github.com/segadamyan/Generative-adversarial-network">Open GitHub repository <span class="visually-hidden">for Convolutional GAN</span><span class="icon-arrow icon-arrow-external" aria-hidden="true"></span></a>
           </div>
         </details>
         <details class="repo" id="repo-variational-autoencoder" data-category="ml" data-repo="Variational-autoencoder">
@@ -343,7 +347,7 @@
           <div class="repo-content">
             <p>The repository contains an image-generation notebook for exploring variational autoencoding.</p>
             <ul class="stack" role="list"><li>Jupyter</li><li>Variational autoencoders</li></ul>
-            <a class="text-link" href="https://github.com/segadamyan/Variational-autoencoder">Open GitHub repository <span class="visually-hidden">for Variational Autoencoder</span><span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://github.com/segadamyan/Variational-autoencoder">Open GitHub repository <span class="visually-hidden">for Variational Autoencoder</span><span class="icon-arrow icon-arrow-external" aria-hidden="true"></span></a>
           </div>
         </details>
         <details class="repo" id="repo-movie-review-generation" data-category="ml" data-repo="Movie-Review-Generation">
@@ -355,7 +359,7 @@
           <div class="repo-content">
             <p>The project includes a model notebook, saved model files, a Flask app, and HTML templates for using the experiment through a browser.</p>
             <ul class="stack" role="list"><li>Python</li><li>Jupyter</li><li>Flask</li></ul>
-            <a class="text-link" href="https://github.com/segadamyan/Movie-Review-Generation">Open GitHub repository <span class="visually-hidden">for Movie Review Generation</span><span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://github.com/segadamyan/Movie-Review-Generation">Open GitHub repository <span class="visually-hidden">for Movie Review Generation</span><span class="icon-arrow icon-arrow-external" aria-hidden="true"></span></a>
           </div>
         </details>
         <details class="repo" id="repo-aichatbot" data-category="agents" data-repo="AIChatbot">
@@ -367,7 +371,7 @@
           <div class="repo-content">
             <p>The training code uses NLTK and a small Keras neural network to classify inputs into intents. The repository includes intent data, a saved model, and chatbot application code.</p>
             <ul class="stack" role="list"><li>Python</li><li>NLTK</li><li>Keras</li><li>Intent classification</li></ul>
-            <a class="text-link" href="https://github.com/segadamyan/AIChatbot">Open GitHub repository <span class="visually-hidden">for Intent Classification Chatbot</span><span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://github.com/segadamyan/AIChatbot">Open GitHub repository <span class="visually-hidden">for Intent Classification Chatbot</span><span class="icon-arrow icon-arrow-external" aria-hidden="true"></span></a>
           </div>
         </details>
         <details class="repo" id="repo-aichatbot-using-api" data-category="agents" data-repo="AIChatbot-using-API">
@@ -379,7 +383,7 @@
           <div class="repo-content">
             <p>The Visual Studio solution includes chat forms, message components, and separate classes for the local AI and OpenAI integrations.</p>
             <ul class="stack" role="list"><li>C#</li><li>Windows Forms</li><li>OpenAI</li></ul>
-            <a class="text-link" href="https://github.com/segadamyan/AIChatbot-using-API">Open GitHub repository <span class="visually-hidden">for Desktop Chatbot Client</span><span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://github.com/segadamyan/AIChatbot-using-API">Open GitHub repository <span class="visually-hidden">for Desktop Chatbot Client</span><span class="icon-arrow icon-arrow-external" aria-hidden="true"></span></a>
           </div>
         </details>
         <details class="repo" id="repo-design-patterns" data-category="software" data-repo="Design-patterns">
@@ -391,7 +395,7 @@
           <div class="repo-content">
             <p>Code examples are organized into behavioral, creational, and structural patterns for study and reference.</p>
             <ul class="stack" role="list"><li>Python</li><li>Software design</li></ul>
-            <a class="text-link" href="https://github.com/segadamyan/Design-patterns">Open GitHub repository <span class="visually-hidden">for Design Patterns in Python</span><span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://github.com/segadamyan/Design-patterns">Open GitHub repository <span class="visually-hidden">for Design Patterns in Python</span><span class="icon-arrow icon-arrow-external" aria-hidden="true"></span></a>
           </div>
         </details>
         <details class="repo" id="repo-segadamyan-github-io" data-category="software" data-repo="segadamyan.github.io">
@@ -403,7 +407,7 @@
           <div class="repo-content">
             <p>The website presents selected projects, career experience, and education. It is published on GitHub Pages through GitHub Actions.</p>
             <ul class="stack" role="list"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>GitHub Pages</li></ul>
-            <a class="text-link" href="https://github.com/segadamyan/segadamyan.github.io">Open GitHub repository <span class="visually-hidden">for Personal Portfolio</span><span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://github.com/segadamyan/segadamyan.github.io">Open GitHub repository <span class="visually-hidden">for Personal Portfolio</span><span class="icon-arrow icon-arrow-external" aria-hidden="true"></span></a>
           </div>
         </details>
         <details class="repo" id="repo-appartement" data-category="software" data-repo="appartement">
@@ -415,7 +419,7 @@
           <div class="repo-content">
             <p>The repository pairs a static HTML gallery with room-specific design visualizations for the apartment.</p>
             <ul class="stack" role="list"><li>HTML</li><li>Static website</li></ul>
-            <a class="text-link" href="https://github.com/segadamyan/appartement">Open GitHub repository <span class="visually-hidden">for Apartment Design Gallery</span><span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://github.com/segadamyan/appartement">Open GitHub repository <span class="visually-hidden">for Apartment Design Gallery</span><span class="icon-arrow icon-arrow-external" aria-hidden="true"></span></a>
           </div>
         </details>
         <details class="repo" id="repo-garik-and-ani" data-category="software" data-repo="garik-and-ani">
@@ -427,7 +431,7 @@
           <div class="repo-content">
             <p>The microsite combines HTML, CSS, JavaScript, and bundled fonts and media in a static page.</p>
             <ul class="stack" role="list"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-            <a class="text-link" href="https://github.com/segadamyan/garik-and-ani">Open GitHub repository <span class="visually-hidden">for Event Microsite</span><span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://github.com/segadamyan/garik-and-ani">Open GitHub repository <span class="visually-hidden">for Event Microsite</span><span class="icon-arrow icon-arrow-external" aria-hidden="true"></span></a>
           </div>
         </details>
         <details class="repo" id="repo-datavisualization" data-category="coursework" data-repo="DataVisualization">
@@ -439,7 +443,7 @@
           <div class="repo-content">
             <p>The dashboard uses Dash and Plotly to present an overview and detailed chart views. Its dependencies also include pandas and SciPy.</p>
             <ul class="stack" role="list"><li>Python</li><li>Dash</li><li>Plotly</li><li>pandas</li></ul>
-            <a class="text-link" href="https://github.com/segadamyan/DataVisualization">Open GitHub repository <span class="visually-hidden">for Applied Statistics Data Visualization</span><span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://github.com/segadamyan/DataVisualization">Open GitHub repository <span class="visually-hidden">for Applied Statistics Data Visualization</span><span class="icon-arrow icon-arrow-external" aria-hidden="true"></span></a>
           </div>
         </details>
         <details class="repo" id="repo-meta-backend" data-category="coursework" data-repo="meta-backend">
@@ -451,7 +455,7 @@
           <div class="repo-content">
             <p>The project implements the Little Lemon application using Django and Django REST Framework. The repository includes authentication work, tests, and setup instructions.</p>
             <ul class="stack" role="list"><li>Python</li><li>Django</li><li>Django REST Framework</li></ul>
-            <a class="text-link" href="https://github.com/segadamyan/meta-backend">Open GitHub repository <span class="visually-hidden">for Little Lemon Backend</span><span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://github.com/segadamyan/meta-backend">Open GitHub repository <span class="visually-hidden">for Little Lemon Backend</span><span class="icon-arrow icon-arrow-external" aria-hidden="true"></span></a>
           </div>
         </details>
         <details class="repo" id="repo-peps" data-category="coursework" data-repo="peps">
@@ -463,7 +467,7 @@
           <div class="repo-content">
             <p>The Group 5 project includes an application entry point, model files, scripts, and a capstone presentation.</p>
             <ul class="stack" role="list"><li>Python</li></ul>
-            <a class="text-link" href="https://github.com/segadamyan/peps">Open GitHub repository <span class="visually-hidden">for PEPs Capstone</span><span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://github.com/segadamyan/peps">Open GitHub repository <span class="visually-hidden">for PEPs Capstone</span><span class="icon-arrow icon-arrow-external" aria-hidden="true"></span></a>
           </div>
         </details>
         <details class="repo" id="repo-partial-differential-equations" data-category="coursework" data-repo="Partial-Differential-Equations">
@@ -475,7 +479,7 @@
           <div class="repo-content">
             <p>The published repository contains the project README and a single notebook named swing.ipynb.</p>
             <ul class="stack" role="list"><li>Jupyter</li><li>Numerical methods</li></ul>
-            <a class="text-link" href="https://github.com/segadamyan/Partial-Differential-Equations">Open GitHub repository <span class="visually-hidden">for Partial Differential Equations</span><span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://github.com/segadamyan/Partial-Differential-Equations">Open GitHub repository <span class="visually-hidden">for Partial Differential Equations</span><span class="icon-arrow icon-arrow-external" aria-hidden="true"></span></a>
           </div>
         </details>
         <details class="repo" id="repo-asds-pyhton2" data-category="coursework" data-repo="ASDS-Pyhton2">
@@ -487,7 +491,7 @@
           <div class="repo-content">
             <p>The repository preserves two homework submissions as Jupyter notebooks.</p>
             <ul class="stack" role="list"><li>Python</li><li>Jupyter</li></ul>
-            <a class="text-link" href="https://github.com/segadamyan/ASDS-Pyhton2">Open GitHub repository <span class="visually-hidden">for ASDS Python II</span><span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://github.com/segadamyan/ASDS-Pyhton2">Open GitHub repository <span class="visually-hidden">for ASDS Python II</span><span class="icon-arrow icon-arrow-external" aria-hidden="true"></span></a>
           </div>
         </details>
         <details class="repo" id="repo-university" data-category="coursework" data-repo="University">
@@ -499,7 +503,7 @@
           <div class="repo-content">
             <p>The repository organizes the exercises as a Visual Studio solution with project files.</p>
             <ul class="stack" role="list"><li>C#</li><li>Visual Studio</li></ul>
-            <a class="text-link" href="https://github.com/segadamyan/University">Open GitHub repository <span class="visually-hidden">for University Programming Exercises</span><span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://github.com/segadamyan/University">Open GitHub repository <span class="visually-hidden">for University Programming Exercises</span><span class="icon-arrow icon-arrow-external" aria-hidden="true"></span></a>
           </div>
         </details>
         <details class="repo" id="repo-tiktaktoe-ai" data-category="coursework" data-repo="TikTakToe-AI">
@@ -511,7 +515,7 @@
           <div class="repo-content">
             <p>The repository contains a packaged Python library with project metadata and source files.</p>
             <ul class="stack" role="list"><li>Python</li></ul>
-            <a class="text-link" href="https://github.com/segadamyan/TikTakToe-AI">Open GitHub repository <span class="visually-hidden">for Tic-Tac-Toe AI</span><span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://github.com/segadamyan/TikTakToe-AI">Open GitHub repository <span class="visually-hidden">for Tic-Tac-Toe AI</span><span class="icon-arrow icon-arrow-external" aria-hidden="true"></span></a>
           </div>
         </details>
         <details class="repo" id="repo-lla-poweriteration" data-category="coursework" data-repo="LLA-PowerIteration">
@@ -523,7 +527,7 @@
           <div class="repo-content">
             <p>The exercise implements the iterative numerical linear algebra method used to estimate a dominant eigenvector.</p>
             <ul class="stack" role="list"><li>Python</li><li>Numerical linear algebra</li></ul>
-            <a class="text-link" href="https://github.com/segadamyan/LLA-PowerIteration">Open GitHub repository <span class="visually-hidden">for Power Iteration</span><span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://github.com/segadamyan/LLA-PowerIteration">Open GitHub repository <span class="visually-hidden">for Power Iteration</span><span class="icon-arrow icon-arrow-external" aria-hidden="true"></span></a>
           </div>
         </details>
         <details class="repo" id="repo-threading-python" data-category="coursework" data-repo="Threading-Python">
@@ -535,7 +539,7 @@
           <div class="repo-content">
             <p>The repository introduces threading through small Python examples intended for learning concurrency fundamentals.</p>
             <ul class="stack" role="list"><li>Python</li><li>Threading</li></ul>
-            <a class="text-link" href="https://github.com/segadamyan/Threading-Python">Open GitHub repository <span class="visually-hidden">for Threading in Python</span><span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://github.com/segadamyan/Threading-Python">Open GitHub repository <span class="visually-hidden">for Threading in Python</span><span class="icon-arrow icon-arrow-external" aria-hidden="true"></span></a>
           </div>
         </details>
         <details class="repo" id="repo-bfs-dfs" data-category="coursework" data-repo="bfs-dfs">
@@ -547,7 +551,7 @@
           <div class="repo-content">
             <p>A single Python script demonstrates breadth-first and depth-first traversal.</p>
             <ul class="stack" role="list"><li>Python</li><li>Graphs</li></ul>
-            <a class="text-link" href="https://github.com/segadamyan/bfs-dfs">Open GitHub repository <span class="visually-hidden">for Breadth-First and Depth-First Search</span><span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://github.com/segadamyan/bfs-dfs">Open GitHub repository <span class="visually-hidden">for Breadth-First and Depth-First Search</span><span class="icon-arrow icon-arrow-external" aria-hidden="true"></span></a>
           </div>
         </details>
         <details class="repo" id="repo-dijsktra" data-category="coursework" data-repo="Dijsktra">
@@ -559,7 +563,7 @@
           <div class="repo-content">
             <p>The repository contains a short Python script for the Dijkstra graph algorithm.</p>
             <ul class="stack" role="list"><li>Python</li><li>Graphs</li></ul>
-            <a class="text-link" href="https://github.com/segadamyan/Dijsktra">Open GitHub repository <span class="visually-hidden">for Dijkstra’s Algorithm</span><span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://github.com/segadamyan/Dijsktra">Open GitHub repository <span class="visually-hidden">for Dijkstra’s Algorithm</span><span class="icon-arrow icon-arrow-external" aria-hidden="true"></span></a>
           </div>
         </details>
         <details class="repo" id="repo-floyd" data-category="coursework" data-repo="Floyd">
@@ -571,7 +575,7 @@
           <div class="repo-content">
             <p>The implementation is contained in the repository’s main Python script.</p>
             <ul class="stack" role="list"><li>Python</li><li>Graphs</li></ul>
-            <a class="text-link" href="https://github.com/segadamyan/Floyd">Open GitHub repository <span class="visually-hidden">for Floyd Graph Algorithm</span><span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://github.com/segadamyan/Floyd">Open GitHub repository <span class="visually-hidden">for Floyd Graph Algorithm</span><span class="icon-arrow icon-arrow-external" aria-hidden="true"></span></a>
           </div>
         </details>
         <details class="repo" id="repo-supersort" data-category="coursework" data-repo="SuperSort">
@@ -583,7 +587,7 @@
           <div class="repo-content">
             <p>The project consists of a single sort.py file with a sorting class and swap helper.</p>
             <ul class="stack" role="list"><li>Python</li><li>Sorting</li></ul>
-            <a class="text-link" href="https://github.com/segadamyan/SuperSort">Open GitHub repository <span class="visually-hidden">for SuperSort</span><span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://github.com/segadamyan/SuperSort">Open GitHub repository <span class="visually-hidden">for SuperSort</span><span class="icon-arrow icon-arrow-external" aria-hidden="true"></span></a>
           </div>
         </details>
         <details class="repo" id="repo-git-training" data-category="coursework" data-repo="git-training">
@@ -595,7 +599,7 @@
           <div class="repo-content">
             <p>The repository contains a minimal Java program and an introductory README for Git practice.</p>
             <ul class="stack" role="list"><li>Git</li><li>Java</li></ul>
-            <a class="text-link" href="https://github.com/segadamyan/git-training">Open GitHub repository <span class="visually-hidden">for Git Training</span><span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://github.com/segadamyan/git-training">Open GitHub repository <span class="visually-hidden">for Git Training</span><span class="icon-arrow icon-arrow-external" aria-hidden="true"></span></a>
           </div>
         </details>
         <details class="repo" id="repo-homework" data-category="coursework" data-repo="homework">
@@ -607,7 +611,7 @@
           <div class="repo-content">
             <p>The materials are published as a small repository of Python Level 1 homework.</p>
             <ul class="stack" role="list"><li>Python</li></ul>
-            <a class="text-link" href="https://github.com/segadamyan/homework">Open GitHub repository <span class="visually-hidden">for Python Level 1 Homework</span><span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://github.com/segadamyan/homework">Open GitHub repository <span class="visually-hidden">for Python Level 1 Homework</span><span class="icon-arrow icon-arrow-external" aria-hidden="true"></span></a>
           </div>
         </details>
         <details class="repo" id="repo-homeworkaca" data-category="coursework" data-repo="homeworkACA">
@@ -619,7 +623,7 @@
           <div class="repo-content">
             <p>The public default branch contains a README and a .github directory.</p>
             <ul class="stack" role="list"><li>GitHub</li></ul>
-            <a class="text-link" href="https://github.com/segadamyan/homeworkACA">Open GitHub repository <span class="visually-hidden">for ACA Homework Repository</span><span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://github.com/segadamyan/homeworkACA">Open GitHub repository <span class="visually-hidden">for ACA Homework Repository</span><span class="icon-arrow icon-arrow-external" aria-hidden="true"></span></a>
           </div>
         </details>
         <details class="repo" id="repo-traveling-agent" data-category="software" data-repo="Traveling-agent">
@@ -631,7 +635,7 @@
           <div class="repo-content">
             <p>The public default branch contains one README.</p>
             <ul class="stack" role="list"><li>Markdown</li></ul>
-            <a class="text-link" href="https://github.com/segadamyan/Traveling-agent">Open GitHub repository <span class="visually-hidden">for Traveling Agent</span><span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://github.com/segadamyan/Traveling-agent">Open GitHub repository <span class="visually-hidden">for Traveling Agent</span><span class="icon-arrow icon-arrow-external" aria-hidden="true"></span></a>
           </div>
         </details>
         <details class="repo" id="repo-gmm-kmeans-cluster-performance-comparison" data-category="forks" data-repo="GMM-KMeans-Cluster-Performance-Comparison">
@@ -643,7 +647,7 @@
           <div class="repo-content">
             <p>The original repository was created by Aram Bughdaryan. My contribution in this fork updates the comparison implementation.</p>
             <ul class="stack" role="list"><li>Python</li><li>Jupyter</li><li>K-means</li><li>Gaussian mixtures</li></ul>
-            <a class="text-link" href="https://github.com/segadamyan/GMM-KMeans-Cluster-Performance-Comparison">Open GitHub repository <span class="visually-hidden">for K-Means and Gaussian Mixture Comparison</span><span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://github.com/segadamyan/GMM-KMeans-Cluster-Performance-Comparison">Open GitHub repository <span class="visually-hidden">for K-Means and Gaussian Mixture Comparison</span><span class="icon-arrow icon-arrow-external" aria-hidden="true"></span></a>
           </div>
         </details>
         <details class="repo" id="repo-asds-ci-cd" data-category="forks" data-repo="asds-ci-cd">
@@ -655,7 +659,7 @@
           <div class="repo-content">
             <p>The upstream exercise contains Python source and tests alongside a requirements file.</p>
             <ul class="stack" role="list"><li>Python</li><li>CI/CD</li></ul>
-            <a class="text-link" href="https://github.com/segadamyan/asds-ci-cd">Open GitHub repository <span class="visually-hidden">for ASDS CI/CD</span><span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://github.com/segadamyan/asds-ci-cd">Open GitHub repository <span class="visually-hidden">for ASDS CI/CD</span><span class="icon-arrow icon-arrow-external" aria-hidden="true"></span></a>
           </div>
         </details>
         <details class="repo" id="repo-design-patterns-2022s1l1" data-category="forks" data-repo="design-patterns-2022S1L1">
@@ -667,7 +671,7 @@
           <div class="repo-content">
             <p>The fork preserves sample materials from the upstream design-patterns training repository.</p>
             <ul class="stack" role="list"><li>Software design</li></ul>
-            <a class="text-link" href="https://github.com/segadamyan/design-patterns-2022S1L1">Open GitHub repository <span class="visually-hidden">for Design Patterns Training Fork</span><span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://github.com/segadamyan/design-patterns-2022S1L1">Open GitHub repository <span class="visually-hidden">for Design Patterns Training Fork</span><span class="icon-arrow icon-arrow-external" aria-hidden="true"></span></a>
           </div>
         </details>
       </div>
@@ -686,14 +690,14 @@
           <h3>Applied Statistics &amp; Data Science</h3>
           <p>YSU’s Statistics master’s specialization covers applied statistics, data engineering, machine learning and deep learning.</p>
           <ul class="stack" role="list"><li>Applied statistics</li><li>Data engineering</li><li>Machine learning</li><li>Deep learning</li><li>NLP</li></ul>
-          <a class="text-link" href="https://www.ysu.am/en/node/56216">YSU 2024/25 program <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="https://www.ysu.am/en/node/56216">YSU 2024/25 program <span class="icon-arrow icon-arrow-external" aria-hidden="true"></span></a>
         </article>
         <article class="degree">
           <div class="degree-meta"><span class="degree-level">BS</span><span>2020–2024</span></div>
           <h3>Computer Science</h3>
           <p>Informatics and Applied Mathematics. GPA 18.5/20. My final project studied image classification with deep neural networks.</p>
           <ul class="stack" role="list"><li>Algorithms</li><li>Programming</li><li>Databases</li><li>Modeling &amp; optimization</li></ul>
-          <a class="text-link" href="https://www.ysu.am/en/node/5359">YSU 2020/21 program <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="https://www.ysu.am/en/node/5359">YSU 2020/21 program <span class="icon-arrow icon-arrow-external" aria-hidden="true"></span></a>
         </article>
       </div>
       <div class="learning">
@@ -713,9 +717,9 @@
         <p>Based in Yerevan, Armenia.</p>
       </div>
       <div class="contact-actions">
-        <a class="button button-lime" href="mailto:adamyanssergey@gmail.com">Email me <span aria-hidden="true">↗</span></a>
-        <a class="text-link" href="https://github.com/segadamyan">GitHub <span aria-hidden="true">↗</span></a>
-        <a class="text-link" href="https://www.linkedin.com/in/sergey-adamyan/">LinkedIn <span aria-hidden="true">↗</span></a>
+        <a class="button button-lime" href="mailto:adamyanssergey@gmail.com">Email me <span class="icon-arrow icon-arrow-external" aria-hidden="true"></span></a>
+        <a class="text-link" href="https://github.com/segadamyan">GitHub <span class="icon-arrow icon-arrow-external" aria-hidden="true"></span></a>
+        <a class="text-link" href="https://www.linkedin.com/in/sergey-adamyan/">LinkedIn <span class="icon-arrow icon-arrow-external" aria-hidden="true"></span></a>
       </div>
     </section>
   </main>
@@ -723,8 +727,8 @@
   <footer class="wrap site-footer">
     <span>Sergey Adamyan</span>
     <div>
-      <button type="button" id="print-profile" hidden>Print <span aria-hidden="true">↗</span></button>
-      <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+      <button type="button" id="print-profile" hidden>Print <span class="icon-arrow icon-arrow-external" aria-hidden="true"></span></button>
+      <a href="#top">Back to top <span class="icon-arrow icon-arrow-up" aria-hidden="true"></span></a>
     </div>
   </footer>
 </body>
