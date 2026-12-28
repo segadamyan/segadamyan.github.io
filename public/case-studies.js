@@ -30,7 +30,7 @@ for (const map of document.querySelectorAll("[data-architecture]")) {
       event.preventDefault();
       if (stage.link.hash !== location.hash) history.pushState(null, "", stage.link.hash);
       showStage(stage);
-      if (stage.detail.getBoundingClientRect().bottom > window.innerHeight) {
+      if (event.detail > 0 && stage.detail.getBoundingClientRect().bottom > window.innerHeight) {
         stage.detail.scrollIntoView({ block: "nearest" });
       }
     });

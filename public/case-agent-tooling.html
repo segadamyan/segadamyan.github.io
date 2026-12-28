@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How Sergey Adamyan built tools for inspecting agent workflows, replaying recorded runs, and reviewing model usage.">
+  <meta name="theme-color" content="#ffffff">
+  <title>Agent developer tooling · Sergey Adamyan</title>
+  <link rel="canonical" href="https://segadamyan.github.io/case-agent-tooling.html">
+  <link rel="icon" type="image/svg+xml" href="./assets/mark.svg?v=2">
+  <link rel="stylesheet" href="./styles.css?v=6">
+  <link rel="stylesheet" href="./case-studies.css?v=2">
+  <script defer src="./app.js?v=2"></script>
+  <script defer src="./case-studies.js?v=2"></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="./">
+        <span class="monogram" aria-hidden="true">SA</span>
+        <span>Sergey Adamyan</span>
+      </a>
+      <nav class="site-nav" aria-label="Portfolio sections">
+        <a href="./#work-projects">Work</a>
+        <a href="./#experience">Experience</a>
+        <a href="./projects.html">Projects</a>
+        <a href="./#education">Education</a>
+      </nav>
+      <a class="header-contact" href="./#contact">Contact <span class="icon-arrow" aria-hidden="true"></span></a>
+    </div>
+  </header>
+
+  <main class="wrap case-page" id="content" tabindex="-1">
+    <a class="case-breadcrumb text-link" href="./#project-agent-tooling"><span class="icon-arrow" aria-hidden="true"></span> Work projects</a>
+    <section class="case-hero" aria-labelledby="case-title">
+      <h1 id="case-title">Agent developer tooling</h1>
+      <p>Tools that help engineers see what happened in a multi-step agent workflow and inspect the moments that shaped its outcome.</p>
+      <ul class="case-context" aria-label="Project areas" role="list">
+        <li>Run inspection</li>
+        <li>Recorded replay</li>
+        <li>Model usage</li>
+      </ul>
+    </section>
+
+    <section class="case-architecture" aria-labelledby="architecture-title">
+      <h2 id="architecture-title">Conceptual architecture</h2>
+      <p>The first three stages illustrate how an engineer investigates a recorded run. Usage reporting covers my separate analytics work. Select a view to see what I built.</p>
+      <div class="architecture-map" data-architecture>
+        <ol class="architecture-flow" aria-label="Run investigation and usage reporting" role="list">
+          <li><a class="architecture-node" href="#tooling-inventory"><strong>Run inventory</strong><span>Find a workflow run</span></a></li>
+          <li><a class="architecture-node" href="#tooling-inspection"><strong>Execution inspection</strong><span>Trace steps and handoffs</span></a></li>
+          <li><a class="architecture-node" href="#tooling-replay"><strong>Recorded replay</strong><span>Step through saved activity</span></a></li>
+          <li class="architecture-separate"><a class="architecture-node" href="#tooling-reporting"><strong>Usage reporting</strong><span>Review model activity</span></a></li>
+        </ol>
+        <div class="architecture-details">
+          <section id="tooling-inventory" tabindex="-1" data-architecture-detail>
+            <h3>Run inventory</h3>
+            <p>Engineers start by locating the agent or run they want to investigate. I optimized the inventory queries behind both lists.</p>
+          </section>
+          <section id="tooling-inspection" tabindex="-1" data-architecture-detail>
+            <h3>Execution inspection</h3>
+            <p>Steps and handoffs give individual events context. I mapped that structure in the run inspector and showed recorded tool activity where it happened.</p>
+          </section>
+          <section id="tooling-replay" tabindex="-1" data-architecture-detail>
+            <h3>Recorded replay</h3>
+            <p>Replay advances through the event history saved during the original run. I added controls for pausing playback and returning to an earlier step.</p>
+          </section>
+          <section id="tooling-reporting" tabindex="-1" data-architecture-detail>
+            <h3>Usage reporting</h3>
+            <p>Model-usage reports help teams review recorded activity across runs. I added that reporting in separate analytics work, along with an execution graph for examining individual runs.</p>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-problem" aria-labelledby="problem-title">
+      <h2 id="problem-title">The problem</h2>
+      <p>When an agent workflow hands work between several steps, its final result can leave important questions open. Engineers need ways to find a past run, examine which step did the work, and return to intermediate activity when debugging.</p>
+    </section>
+
+    <section class="case-contributions" aria-labelledby="contributions-title">
+      <h2 id="contributions-title">What I built</h2>
+      <div class="contribution-list">
+        <article>
+          <h3>A visual run inspector</h3>
+          <p>I made workflow steps and handoffs visible in the inspector and put recorded tool events alongside the steps that used them.</p>
+        </article>
+        <article>
+          <h3>Replay for debugging</h3>
+          <p>I let engineers move backward and forward through saved events so they could examine intermediate activity at their own pace.</p>
+        </article>
+        <article>
+          <h3>Execution and model reporting</h3>
+          <p>I added an execution graph in the analytics tools to help reviewers inspect individual runs. The model-usage report supports a broader view of recorded model activity.</p>
+        </article>
+        <article>
+          <h3>Faster inventory queries</h3>
+          <p>I optimized the queries used to list agents and runs, the starting point for many investigations.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="case-outcome" aria-labelledby="outcome-title">
+      <h2 id="outcome-title">What changed</h2>
+      <p>An engineer investigating an unexpected result can return to the recorded run and narrow the investigation to a step, a handoff, or a tool event. Usage reporting gives the team a separate view for reviewing model activity across runs.</p>
+    </section>
+
+    <nav class="case-next" aria-labelledby="related-title">
+      <h2 id="related-title">Related case studies</h2>
+      <ul role="list">
+        <li><a class="text-link" href="./case-pd-agent.html">PD Agent &amp; Engine <span class="icon-arrow" aria-hidden="true"></span></a></li>
+        <li><a class="text-link" href="./case-release-documentation.html">Release documentation pilot <span class="icon-arrow" aria-hidden="true"></span></a></li>
+      </ul>
+    </nav>
+  </main>
+
+  <footer class="wrap site-footer">
+    <span>Sergey Adamyan</span>
+    <div>
+      <a href="./#work-projects">Work projects</a>
+      <a href="#top">Back to top <span class="icon-arrow icon-arrow-up" aria-hidden="true"></span></a>
+    </div>
+  </footer>
+</body>
+</html>

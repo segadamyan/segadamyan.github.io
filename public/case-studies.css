@@ -70,7 +70,8 @@
   list-style: none;
 }
 .architecture-flow > li { position: relative; }
-.architecture-flow > li + li::before, .architecture-flow > li + li::after {
+.architecture-flow > li + li:not(.architecture-separate)::before,
+.architecture-flow > li + li:not(.architecture-separate)::after {
   content: "";
   position: absolute;
   pointer-events: none;
