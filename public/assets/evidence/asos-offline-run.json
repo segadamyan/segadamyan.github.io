@@ -1,0 +1,32 @@
+{
+  "scenario": "Offline integration fixture, scripted model turns",
+  "question": "What is the sum of the integers 1 through 20?",
+  "reference": "B · 210",
+  "trace": [
+    {
+      "agent": "Orchestrator",
+      "tool": "delegate_task",
+      "arguments": {
+        "agent_type": "math",
+        "task": "What is the sum of the integers 1 through 20?"
+      },
+      "success": true,
+      "result": "210"
+    },
+    {
+      "agent": "Math specialist",
+      "tool": "calculator",
+      "arguments": {
+        "expression": "20*(20+1)/2"
+      },
+      "success": true,
+      "result": "{'result': 210.0}"
+    }
+  ],
+  "evaluation": {
+    "predicted_option": "B",
+    "predicted_text": "210",
+    "matches_reference": true,
+    "orchestrator_tool_calls": 1
+  }
+}

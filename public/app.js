@@ -1,86 +1,103 @@
 "use strict";
 
-const search = document.querySelector("#repo-search");
-const filters = [...document.querySelectorAll(".filter")];
-const repoStatus = document.querySelector("#repo-status");
-const emptyState = document.querySelector("#empty-state");
-
-function normalize(value) {
-  return value.toLocaleLowerCase().replace(/[^\p{L}\p{N}+#]+/gu, " ").trim();
-}
-
-const projects = [...document.querySelectorAll(".repo")].map((project) => ({
-  element: project,
-  category: project.dataset.category,
-  terms: normalize([
-    project.dataset.repo,
-    project.querySelector("summary").textContent,
-    project.querySelector(".repo-content p").textContent,
-    ...[...project.querySelectorAll(".stack li")].map((tag) => tag.textContent),
-  ].join(" ")),
+const page = document.body.dataset.page;
+const header = document.querySelector(".site-header");
+const sectionLinks = [...document.querySelectorAll("[data-section-link]")].map((link) => ({
+  link,
+  section: document.getElementById(link.hash.slice(1)),
 }));
 
-let category = "all";
-
-function filterProjects() {
-  const tokens = normalize(search.value).split(" ").filter(Boolean);
-  let count = 0;
-
-  for (const project of projects) {
-    const matchesCategory = category === "all" || category === project.category;
-    const matchesSearch = tokens.every((token) => project.terms.includes(token));
-    project.element.hidden = !(matchesCategory && matchesSearch);
-    if (!project.element.hidden) count += 1;
-  }
-
-  repoStatus.textContent = count === projects.length
-    ? `${count} public repositories`
-    : `${count} of ${projects.length} public repositories`;
-  emptyState.hidden = count > 0;
+if (page === "portfolio" && location.hash.startsWith("#repo-")) {
+  const archive = new URL("./projects.html", location.href);
+  archive.search = location.search;
+  archive.hash = location.hash;
+  location.replace(archive);
 }
 
-function setCategory(nextCategory) {
-  category = nextCategory;
-  for (const button of filters) {
-    button.setAttribute("aria-pressed", String(button.dataset.filter === category));
-  }
-  filterProjects();
-}
+function updateCurrentSection() {
+  const activationLine = header.getBoundingClientRect().bottom + 24;
+  let activeSection;
 
-function resetFilters() {
-  search.value = "";
-  setCategory("all");
-}
-
-function updateAnchor() {
-  const target = document.getElementById(location.hash.slice(1));
-  const section = target?.closest("main section");
-  for (const link of document.querySelectorAll(".site-nav a")) {
-    if (section && link.hash === `#${section.id}`) link.setAttribute("aria-current", "location");
-    else link.removeAttribute("aria-current");
+  for (const entry of sectionLinks) {
+    if (entry.section.getBoundingClientRect().top <= activationLine) {
+      activeSection = entry;
+    }
   }
 
-  if (target?.classList.contains("repo")) {
-    if (target.hidden) resetFilters();
-    target.open = true;
-    target.scrollIntoView();
+  if (window.scrollY > 0 && window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 4) {
+    activeSection = sectionLinks[sectionLinks.length - 1];
+  }
+
+  for (const entry of sectionLinks) {
+    if (entry === activeSection) entry.link.setAttribute("aria-current", "location");
+    else entry.link.removeAttribute("aria-current");
   }
 }
 
-for (const button of filters) {
-  button.addEventListener("click", () => setCategory(button.dataset.filter));
+if (header) {
+  function measureHeader() {
+    const height = Math.ceil(header.getBoundingClientRect().height);
+    document.documentElement.style.setProperty("--sticky-header-size", `${height}px`);
+    if (sectionLinks.length) updateCurrentSection();
+  }
+
+  measureHeader();
+  if ("ResizeObserver" in window) {
+    new ResizeObserver(measureHeader).observe(header);
+  } else {
+    window.addEventListener("resize", measureHeader);
+  }
 }
-search.addEventListener("input", filterProjects);
-document.querySelector("#reset-filters").addEventListener("click", () => {
-  resetFilters();
-  search.focus();
-});
 
-document.querySelector("#archive-controls").hidden = false;
-const printButton = document.querySelector("#print-profile");
-printButton.hidden = false;
-printButton.addEventListener("click", () => window.print());
-window.addEventListener("hashchange", updateAnchor);
+if (sectionLinks.length) {
+  let scheduled = false;
+  window.addEventListener("scroll", () => {
+    if (scheduled) return;
+    scheduled = true;
+    requestAnimationFrame(() => {
+      scheduled = false;
+      updateCurrentSection();
+    });
+  }, { passive: true });
+}
 
-filterProjects();
-updateAnchor();
+const copyButton = document.querySelector("#copy-email");
+const copyFeedback = document.querySelector("#copy-feedback");
+let feedbackTimeout;
+
+async function copyEmail(address) {
+  clearTimeout(feedbackTimeout);
+  copyFeedback.textContent = "";
+  let message;
+
+  try {
+    await navigator.clipboard.writeText(address.textContent.trim());
+    message = "Email copied.";
+  } catch {
+    message = "Copy unavailable. Select the address to copy it.";
+  }
+
+  copyFeedback.textContent = message;
+  feedbackTimeout = setTimeout(() => { copyFeedback.textContent = ""; }, 4500);
+}
+
+if (copyButton) {
+  copyButton.hidden = false;
+  if ("commandForElement" in HTMLButtonElement.prototype) {
+    document.addEventListener("command", (event) => {
+      if (event.source === copyButton && event.command === "--copy-email") {
+        copyEmail(event.target);
+      }
+    }, true);
+  } else {
+    copyButton.addEventListener("click", () => {
+      copyEmail(document.getElementById(copyButton.getAttribute("commandfor")));
+    });
+  }
+}
+
+const resumePrint = document.querySelector("#print-resume");
+if (resumePrint) {
+  resumePrint.hidden = false;
+  resumePrint.addEventListener("click", () => window.print());
+}
