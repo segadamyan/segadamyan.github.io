@@ -323,6 +323,7 @@ a, button, summary, input { -webkit-tap-highlight-color: transparent; }
   letter-spacing: -.032em;
 }
 .work-project h3 span { color: var(--muted); font-size: .75em; }
+.work-case-link { min-block-size: 2.75rem; margin-block-start: .2rem; }
 .work-project-intro p {
   margin-block-start: .45rem;
   max-inline-size: 41ch;
